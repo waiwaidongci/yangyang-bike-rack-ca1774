@@ -1,0 +1,430 @@
+{
+  "ts": "2026-12-02T20:45:45Z",
+  "signed": [
+    {
+      "path": "/workspace/pair-ledger/state/signed/signed_conclusion_resume-change-demo.json",
+      "conclusion_id": "RESUME-CHANGE-DEMO-SIGN-20261202T204545-ec5886cc",
+      "case_id": "resume-change-demo",
+      "signed": true,
+      "clue_set_sha256": "ec5886cc898a0b983a148b981c2b2e349d44a03e0d3e30d92fdfbf32151af153",
+      "clue_hash_reverified": true,
+      "pairings": [
+        {
+          "site": "library_lane",
+          "rack": "compact_post",
+          "lift": 0.7720552,
+          "margin": 25
+        },
+        {
+          "site": "plaza_edge",
+          "rack": "cargo_bay",
+          "lift": 0.71969863,
+          "margin": 15
+        },
+        {
+          "site": "hall_north",
+          "rack": "standard_loop",
+          "lift": 0.33765564,
+          "margin": 15
+        },
+        {
+          "site": "clinic_back",
+          "rack": "compact_post",
+          "lift": 0.70679235,
+          "margin": 32
+        },
+        {
+          "site": "market_west",
+          "rack": "cargo_bay",
+          "lift": 0.65167797,
+          "margin": 65
+        },
+        {
+          "site": "studio_row",
+          "rack": "standard_loop",
+          "lift": 0.31274159,
+          "margin": 44
+        }
+      ],
+      "gate_observed": 0.98957901
+    },
+    {
+      "path": "/workspace/pair-ledger/state/signed/signed_conclusion_w39-reconciled-changed.json",
+      "conclusion_id": "W39-RECONCILED-CHANGED-SIGN-20261202T204545-5bc4f576",
+      "case_id": "w39-reconciled-changed",
+      "signed": true,
+      "clue_set_sha256": "5bc4f576ab0881c4411226d8f2dd00d0f6dcc90d275403e8f2e27b5fa7ea099e",
+      "clue_hash_reverified": true,
+      "pairings": [
+        {
+          "site": "library_lane",
+          "rack": "compact_post",
+          "lift": 0.7720552,
+          "margin": 25
+        },
+        {
+          "site": "plaza_edge",
+          "rack": "cargo_bay",
+          "lift": 0.71969863,
+          "margin": 15
+        },
+        {
+          "site": "hall_north",
+          "rack": "standard_loop",
+          "lift": 0.33765564,
+          "margin": 15
+        },
+        {
+          "site": "clinic_back",
+          "rack": "compact_post",
+          "lift": 0.70679235,
+          "margin": 32
+        },
+        {
+          "site": "market_west",
+          "rack": "cargo_bay",
+          "lift": 0.65167797,
+          "margin": 65
+        },
+        {
+          "site": "studio_row",
+          "rack": "standard_loop",
+          "lift": 0.31274159,
+          "margin": 44
+        }
+      ],
+      "gate_observed": 0.98957901
+    },
+    {
+      "path": "/workspace/pair-ledger/state/signed/signed_conclusion_w39-reconciled.json",
+      "conclusion_id": "W39-RECONCILED-SIGN-20261202T204545-233e8792",
+      "case_id": "w39-reconciled",
+      "signed": true,
+      "clue_set_sha256": "233e8792a7a348c484124c1405cfffaa9079d56d1b4b0a773192219134391c9a",
+      "clue_hash_reverified": true,
+      "pairings": [
+        {
+          "site": "library_lane",
+          "rack": "compact_post",
+          "lift": 0.7720552,
+          "margin": 25
+        },
+        {
+          "site": "plaza_edge",
+          "rack": "cargo_bay",
+          "lift": 0.71969863,
+          "margin": 15
+        },
+        {
+          "site": "hall_north",
+          "rack": "standard_loop",
+          "lift": 0.33765564,
+          "margin": 15
+        },
+        {
+          "site": "clinic_back",
+          "rack": "compact_post",
+          "lift": 0.70679235,
+          "margin": 32
+        },
+        {
+          "site": "market_west",
+          "rack": "cargo_bay",
+          "lift": 0.65167797,
+          "margin": 65
+        },
+        {
+          "site": "studio_row",
+          "rack": "standard_loop",
+          "lift": 0.31274159,
+          "margin": 44
+        }
+      ],
+      "gate_observed": 0.98957901
+    }
+  ],
+  "suspended": [
+    {
+      "path": "/workspace/pair-ledger/state/signed/conclusion_drill-coverage-gap_SUSPENDED.json",
+      "case_id": "drill-coverage-gap",
+      "decision": "suspended_dispute",
+      "dispute_id": "DISP-drill-coverage-gap-02",
+      "reason": "coverage_gap: union covers 5/6 sites; missing=['studio_row']"
+    },
+    {
+      "path": "/workspace/pair-ledger/state/signed/conclusion_w39-teams-raw_SUSPENDED.json",
+      "case_id": "w39-teams-raw",
+      "decision": "suspended_pending_reconciliation",
+      "dispute_id": "DISP-w39-teams-raw-01",
+      "reason": "choice_conflict: teams confirm different racks for the same site(s)"
+    }
+  ],
+  "pending": [],
+  "disputes": [
+    {
+      "dispute_id": "DISP-w39-teams-raw-01",
+      "case_id": "w39-teams-raw",
+      "opened_at": "2026-12-02T20:45:44Z",
+      "reason": "choice_conflict: teams confirm different racks for the same site(s)",
+      "status": "resolved",
+      "submissions": [
+        {
+          "team_id": "team_weekday",
+          "label": "一队·工作日全量巡查班",
+          "survey": "weekday",
+          "rows_sha256": "222ee702e361c9d780066292b5f81e0787ed3c09593cd170cbc89d339f66cbe2",
+          "confirmed_pairs": [
+            {
+              "site": "market_west",
+              "rack_type": "cargo_bay",
+              "target_size": "longtail",
+              "basis_association_lift": 0.83477116,
+              "clearance_margin_cm": 65
+            },
+            {
+              "site": "library_lane",
+              "rack_type": "compact_post",
+              "target_size": "compact",
+              "basis_association_lift": 0.73964093,
+              "clearance_margin_cm": 25
+            },
+            {
+              "site": "hall_north",
+              "rack_type": "standard_loop",
+              "target_size": "standard",
+              "basis_association_lift": 0.37856958,
+              "clearance_margin_cm": 15
+            },
+            {
+              "site": "clinic_back",
+              "rack_type": "compact_post",
+              "target_size": "folding",
+              "basis_association_lift": 0.63026284,
+              "clearance_margin_cm": 32
+            },
+            {
+              "site": "plaza_edge",
+              "rack_type": "cargo_bay",
+              "target_size": "longtail",
+              "basis_association_lift": 0.57599612,
+              "clearance_margin_cm": 15
+            },
+            {
+              "site": "studio_row",
+              "rack_type": "standard_loop",
+              "target_size": "standard",
+              "basis_association_lift": 0.35835038,
+              "clearance_margin_cm": 44
+            }
+          ],
+          "sites_covered": [
+            "clinic_back",
+            "hall_north",
+            "library_lane",
+            "market_west",
+            "plaza_edge",
+            "studio_row"
+          ]
+        },
+        {
+          "team_id": "team_weekend",
+          "label": "二队·周末轮换抽查班",
+          "survey": "weekend",
+          "rows_sha256": "5dd71d39c6d49fc5f21ce8080d6e7bb8f6632f7c47778a90533cd0c3d681d452",
+          "confirmed_pairs": [
+            {
+              "site": "plaza_edge",
+              "rack_type": "cargo_bay",
+              "target_size": "longtail",
+              "basis_association_lift": 0.9264952,
+              "clearance_margin_cm": 15
+            },
+            {
+              "site": "clinic_back",
+              "rack_type": "compact_post",
+              "target_size": "folding",
+              "basis_association_lift": 0.815055,
+              "clearance_margin_cm": 32
+            },
+            {
+              "site": "hall_north",
+              "rack_type": "standard_loop",
+              "target_size": "standard",
+              "basis_association_lift": 0.1997599,
+              "clearance_margin_cm": 15
+            },
+            {
+              "site": "library_lane",
+              "rack_type": "compact_post",
+              "target_size": "folding",
+              "basis_association_lift": 0.80427117,
+              "clearance_margin_cm": 25
+            },
+            {
+              "site": "studio_row",
+              "rack_type": "standard_loop",
+              "target_size": "standard",
+              "basis_association_lift": 0.17080636,
+              "clearance_margin_cm": 44
+            },
+            {
+              "site": "market_west",
+              "rack_type": "standard_loop",
+              "target_size": "standard",
+              "basis_association_lift": 0.11989365,
+              "clearance_margin_cm": 125
+            }
+          ],
+          "sites_covered": [
+            "clinic_back",
+            "hall_north",
+            "library_lane",
+            "market_west",
+            "plaza_edge",
+            "studio_row"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "site": "market_west",
+          "choices": [
+            {
+              "team_id": "team_weekday",
+              "rack_type": "cargo_bay",
+              "basis_association_lift": 0.83477116
+            },
+            {
+              "team_id": "team_weekend",
+              "rack_type": "standard_loop",
+              "basis_association_lift": 0.11989365
+            }
+          ]
+        }
+      ],
+      "resolved_at": "2026-12-02T20:45:45Z",
+      "resolution": "以180行全场合并观测为准重算二维CA：market_west 配 cargo_bay（全场 lift=+0.652、工作日队 +0.835；cargo_bay×longtail/wide_cargo 在三种CA中同正且强）；周末队因该点轮换仅调查 compact_post/standard_loop 两架，其 standard_loop(+0.120)/angled_rail(+0.117)/cargo_bay(+0.109) 近似并列，证据不足，原笔据保留于争议登记。",
+      "resolved_by": "reconciled-clue-set"
+    },
+    {
+      "dispute_id": "DISP-drill-coverage-gap-02",
+      "case_id": "drill-coverage-gap",
+      "opened_at": "2026-12-02T20:45:45Z",
+      "reason": "coverage_gap: union covers 5/6 sites; missing=['studio_row']",
+      "status": "open",
+      "submissions": [
+        {
+          "team_id": "drill_team_alpha",
+          "label": "演练甲队",
+          "survey": "weekday",
+          "rows_sha256": null,
+          "confirmed_pairs": [
+            {
+              "site": "library_lane",
+              "rack_type": "compact_post"
+            },
+            {
+              "site": "hall_north",
+              "rack_type": "standard_loop"
+            },
+            {
+              "site": "market_west",
+              "rack_type": "cargo_bay"
+            }
+          ],
+          "sites_covered": [
+            "hall_north",
+            "library_lane",
+            "market_west"
+          ]
+        },
+        {
+          "team_id": "drill_team_beta",
+          "label": "演练乙队",
+          "survey": "weekend",
+          "rows_sha256": null,
+          "confirmed_pairs": [
+            {
+              "site": "plaza_edge",
+              "rack_type": "cargo_bay"
+            },
+            {
+              "site": "clinic_back",
+              "rack_type": "compact_post"
+            }
+          ],
+          "sites_covered": [
+            "clinic_back",
+            "plaza_edge"
+          ]
+        }
+      ],
+      "missing_sites": [
+        "studio_row"
+      ],
+      "drill": true
+    }
+  ],
+  "checkpoints": [
+    {
+      "case_id": "drill-coverage-gap",
+      "clue_sha256": "879efdbbd54fb17678c233e272d993550046644e338f09c0f9abdafe904ae2da",
+      "completed": [
+        "ca_analysis",
+        "load_clues",
+        "sign_audit",
+        "sign_conclusion",
+        "team_rules"
+      ],
+      "updated_at": "2026-12-02T20:45:45Z"
+    },
+    {
+      "case_id": "resume-change-demo",
+      "clue_sha256": "ec5886cc898a0b983a148b981c2b2e349d44a03e0d3e30d92fdfbf32151af153",
+      "completed": [
+        "ca_analysis",
+        "load_clues",
+        "sign_audit",
+        "sign_conclusion",
+        "team_rules"
+      ],
+      "updated_at": "2026-12-02T20:45:45Z"
+    },
+    {
+      "case_id": "w39-reconciled-changed",
+      "clue_sha256": "5bc4f576ab0881c4411226d8f2dd00d0f6dcc90d275403e8f2e27b5fa7ea099e",
+      "completed": [
+        "ca_analysis",
+        "load_clues",
+        "sign_audit",
+        "sign_conclusion",
+        "team_rules"
+      ],
+      "updated_at": "2026-12-02T20:45:45Z"
+    },
+    {
+      "case_id": "w39-reconciled",
+      "clue_sha256": "233e8792a7a348c484124c1405cfffaa9079d56d1b4b0a773192219134391c9a",
+      "completed": [
+        "ca_analysis",
+        "load_clues",
+        "sign_audit",
+        "sign_conclusion",
+        "team_rules"
+      ],
+      "updated_at": "2026-12-02T20:45:45Z"
+    },
+    {
+      "case_id": "w39-teams-raw",
+      "clue_sha256": "3df186fbf6fae27a4e322ad5d154c00402936ff5398db953047a87e3eed72fbc",
+      "completed": [
+        "ca_analysis",
+        "load_clues",
+        "sign_audit",
+        "sign_conclusion",
+        "team_rules"
+      ],
+      "updated_at": "2026-12-02T20:45:44Z"
+    }
+  ]
+}

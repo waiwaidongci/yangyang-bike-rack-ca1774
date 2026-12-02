@@ -1,0 +1,13 @@
+{
+  "case_id": "w39-reconciled",
+  "clue_set_path": "/workspace/pair-ledger/state/clues/w39-reconciled.json",
+  "clue_sha256": "233e8792a7a348c484124c1405cfffaa9079d56d1b4b0a773192219134391c9a",
+  "completed": [
+    "ca_analysis",
+    "load_clues",
+    "sign_audit",
+    "sign_conclusion",
+    "team_rules"
+  ],
+  "updated_at": "2026-12-02T20:45:45Z"
+}

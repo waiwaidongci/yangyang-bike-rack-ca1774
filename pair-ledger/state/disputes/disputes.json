@@ -1,0 +1,208 @@
+{
+  "schema": "pair-ledger/disputes/v1",
+  "disputes": [
+    {
+      "dispute_id": "DISP-w39-teams-raw-01",
+      "case_id": "w39-teams-raw",
+      "opened_at": "2026-12-02T20:45:44Z",
+      "reason": "choice_conflict: teams confirm different racks for the same site(s)",
+      "status": "resolved",
+      "submissions": [
+        {
+          "team_id": "team_weekday",
+          "label": "一队·工作日全量巡查班",
+          "survey": "weekday",
+          "rows_sha256": "222ee702e361c9d780066292b5f81e0787ed3c09593cd170cbc89d339f66cbe2",
+          "confirmed_pairs": [
+            {
+              "site": "market_west",
+              "rack_type": "cargo_bay",
+              "target_size": "longtail",
+              "basis_association_lift": 0.83477116,
+              "clearance_margin_cm": 65
+            },
+            {
+              "site": "library_lane",
+              "rack_type": "compact_post",
+              "target_size": "compact",
+              "basis_association_lift": 0.73964093,
+              "clearance_margin_cm": 25
+            },
+            {
+              "site": "hall_north",
+              "rack_type": "standard_loop",
+              "target_size": "standard",
+              "basis_association_lift": 0.37856958,
+              "clearance_margin_cm": 15
+            },
+            {
+              "site": "clinic_back",
+              "rack_type": "compact_post",
+              "target_size": "folding",
+              "basis_association_lift": 0.63026284,
+              "clearance_margin_cm": 32
+            },
+            {
+              "site": "plaza_edge",
+              "rack_type": "cargo_bay",
+              "target_size": "longtail",
+              "basis_association_lift": 0.57599612,
+              "clearance_margin_cm": 15
+            },
+            {
+              "site": "studio_row",
+              "rack_type": "standard_loop",
+              "target_size": "standard",
+              "basis_association_lift": 0.35835038,
+              "clearance_margin_cm": 44
+            }
+          ],
+          "sites_covered": [
+            "clinic_back",
+            "hall_north",
+            "library_lane",
+            "market_west",
+            "plaza_edge",
+            "studio_row"
+          ]
+        },
+        {
+          "team_id": "team_weekend",
+          "label": "二队·周末轮换抽查班",
+          "survey": "weekend",
+          "rows_sha256": "5dd71d39c6d49fc5f21ce8080d6e7bb8f6632f7c47778a90533cd0c3d681d452",
+          "confirmed_pairs": [
+            {
+              "site": "plaza_edge",
+              "rack_type": "cargo_bay",
+              "target_size": "longtail",
+              "basis_association_lift": 0.9264952,
+              "clearance_margin_cm": 15
+            },
+            {
+              "site": "clinic_back",
+              "rack_type": "compact_post",
+              "target_size": "folding",
+              "basis_association_lift": 0.815055,
+              "clearance_margin_cm": 32
+            },
+            {
+              "site": "hall_north",
+              "rack_type": "standard_loop",
+              "target_size": "standard",
+              "basis_association_lift": 0.1997599,
+              "clearance_margin_cm": 15
+            },
+            {
+              "site": "library_lane",
+              "rack_type": "compact_post",
+              "target_size": "folding",
+              "basis_association_lift": 0.80427117,
+              "clearance_margin_cm": 25
+            },
+            {
+              "site": "studio_row",
+              "rack_type": "standard_loop",
+              "target_size": "standard",
+              "basis_association_lift": 0.17080636,
+              "clearance_margin_cm": 44
+            },
+            {
+              "site": "market_west",
+              "rack_type": "standard_loop",
+              "target_size": "standard",
+              "basis_association_lift": 0.11989365,
+              "clearance_margin_cm": 125
+            }
+          ],
+          "sites_covered": [
+            "clinic_back",
+            "hall_north",
+            "library_lane",
+            "market_west",
+            "plaza_edge",
+            "studio_row"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "site": "market_west",
+          "choices": [
+            {
+              "team_id": "team_weekday",
+              "rack_type": "cargo_bay",
+              "basis_association_lift": 0.83477116
+            },
+            {
+              "team_id": "team_weekend",
+              "rack_type": "standard_loop",
+              "basis_association_lift": 0.11989365
+            }
+          ]
+        }
+      ],
+      "resolved_at": "2026-12-02T20:45:45Z",
+      "resolution": "以180行全场合并观测为准重算二维CA：market_west 配 cargo_bay（全场 lift=+0.652、工作日队 +0.835；cargo_bay×longtail/wide_cargo 在三种CA中同正且强）；周末队因该点轮换仅调查 compact_post/standard_loop 两架，其 standard_loop(+0.120)/angled_rail(+0.117)/cargo_bay(+0.109) 近似并列，证据不足，原笔据保留于争议登记。",
+      "resolved_by": "reconciled-clue-set"
+    },
+    {
+      "dispute_id": "DISP-drill-coverage-gap-02",
+      "case_id": "drill-coverage-gap",
+      "opened_at": "2026-12-02T20:45:45Z",
+      "reason": "coverage_gap: union covers 5/6 sites; missing=['studio_row']",
+      "status": "open",
+      "submissions": [
+        {
+          "team_id": "drill_team_alpha",
+          "label": "演练甲队",
+          "survey": "weekday",
+          "rows_sha256": null,
+          "confirmed_pairs": [
+            {
+              "site": "library_lane",
+              "rack_type": "compact_post"
+            },
+            {
+              "site": "hall_north",
+              "rack_type": "standard_loop"
+            },
+            {
+              "site": "market_west",
+              "rack_type": "cargo_bay"
+            }
+          ],
+          "sites_covered": [
+            "hall_north",
+            "library_lane",
+            "market_west"
+          ]
+        },
+        {
+          "team_id": "drill_team_beta",
+          "label": "演练乙队",
+          "survey": "weekend",
+          "rows_sha256": null,
+          "confirmed_pairs": [
+            {
+              "site": "plaza_edge",
+              "rack_type": "cargo_bay"
+            },
+            {
+              "site": "clinic_back",
+              "rack_type": "compact_post"
+            }
+          ],
+          "sites_covered": [
+            "clinic_back",
+            "plaza_edge"
+          ]
+        }
+      ],
+      "missing_sites": [
+        "studio_row"
+      ],
+      "drill": true
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "w39-teams-raw",
+  "clue_set_path": "/workspace/pair-ledger/state/clues/w39-teams-raw.json",
+  "clue_set_sha256": "3df186fbf6fae27a4e322ad5d154c00402936ff5398db953047a87e3eed72fbc",
+  "title": "W39 两队并发确认线索（原始）",
+  "n_clues": 20,
+  "n_team_envelopes": 2,
+  "field_sites": [
+    "library_lane",
+    "hall_north",
+    "market_west",
+    "plaza_edge",
+    "clinic_back",
+    "studio_row"
+  ],
+  "drill": false,
+  "ts": "2026-12-02T20:45:44Z"
+}

@@ -1,0 +1,1133 @@
+{
+  "conclusion_id": "W39-RECONCILED-SIGN-20261202T204545-233e8792",
+  "case_id": "w39-reconciled",
+  "schema": "pair-ledger/signed-conclusion/v1",
+  "signed_at": "2026-12-02T20:45:45Z",
+  "signed": true,
+  "signer": "pair-ledger protocol executor (Claude Code) applying the standing pairing protocol; formal system-of-record approval recorded via the reviewer role in the CA API",
+  "decision": "signed",
+  "rule_compliance": {
+    "separate_rack_size_dimensions": true,
+    "two_dimensional_ca_for_every_feasible_partition": [
+      "full",
+      "team_weekday",
+      "team_weekend"
+    ],
+    "sign_uniformity_required": "all-positive-or-all-negative per rack x size cell",
+    "non_unique_pairing_signable": true,
+    "uncomputable_disposition": "pending_check",
+    "team_dispute_rule_applied": true,
+    "resume_keyed_by_clue_sha256": true,
+    "readback_binds_clue_snapshot": true
+  },
+  "gate": {
+    "metric": "retained_inertia_share",
+    "observed_2d": 0.98957901,
+    "threshold": 0.82,
+    "met": true,
+    "one_dimension_observed": 0.7054631,
+    "note": "1D retained inertia below gate; protocol mandates 2D."
+  },
+  "ca_summary": {
+    "total_inertia": 0.64963435,
+    "inertia_by_axis": [
+      0.45829307,
+      0.18457146,
+      0.00676983
+    ],
+    "partitions": [
+      {
+        "partition_id": "full",
+        "row_count": 180,
+        "rows_sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+        "retained_inertia_share": 0.98957901
+      },
+      {
+        "partition_id": "team_weekday",
+        "row_count": 120,
+        "rows_sha256": "222ee702e361c9d780066292b5f81e0787ed3c09593cd170cbc89d339f66cbe2",
+        "retained_inertia_share": 0.98781829
+      },
+      {
+        "partition_id": "team_weekend",
+        "row_count": 60,
+        "rows_sha256": "5dd71d39c6d49fc5f21ce8080d6e7bb8f6632f7c47778a90533cd0c3d681d452",
+        "retained_inertia_share": 0.99404845
+      }
+    ],
+    "rack_principal_coordinates": {
+      "compact_post": [
+        -0.88797727,
+        -0.43347102
+      ],
+      "angled_rail": [
+        -0.25315648,
+        0.1950434
+      ],
+      "standard_loop": [
+        0.03506025,
+        0.64313284
+      ],
+      "cargo_bay": [
+        0.93899311,
+        -0.32907575
+      ]
+    },
+    "size_principal_coordinates": {
+      "folding": [
+        -0.82521861,
+        -0.38580347
+      ],
+      "compact": [
+        -0.67427224,
+        -0.16100669
+      ],
+      "standard": [
+        0.04896964,
+        0.60124594
+      ],
+      "longtail": [
+        0.87251898,
+        -0.23800327
+      ],
+      "wide_cargo": [
+        0.96246382,
+        -0.43713979
+      ]
+    }
+  },
+  "sign_audit_summary": {
+    "stable_positive": 6,
+    "stable_negative": 12,
+    "mixed_or_zero": 2
+  },
+  "sign_stable_cells": [
+    {
+      "rack_type": "compact_post",
+      "bike_size": "folding",
+      "verdict": "stable_positive",
+      "association_lift_by_partition": {
+        "full": 1.47169221,
+        "team_weekday": 1.45610446,
+        "team_weekend": 1.43444646
+      }
+    },
+    {
+      "rack_type": "compact_post",
+      "bike_size": "compact",
+      "verdict": "stable_positive",
+      "association_lift_by_partition": {
+        "full": 1.04688486,
+        "team_weekday": 1.07853365,
+        "team_weekend": 0.98404475
+      }
+    },
+    {
+      "rack_type": "compact_post",
+      "bike_size": "standard",
+      "verdict": "stable_negative",
+      "association_lift_by_partition": {
+        "full": -0.67087132,
+        "team_weekday": -0.60136749,
+        "team_weekend": -0.79356547
+      }
+    },
+    {
+      "rack_type": "compact_post",
+      "bike_size": "longtail",
+      "verdict": "stable_negative",
+      "association_lift_by_partition": {
+        "full": -0.90433387,
+        "team_weekday": -0.86562052,
+        "team_weekend": -0.95868652
+      }
+    },
+    {
+      "rack_type": "compact_post",
+      "bike_size": "wide_cargo",
+      "verdict": "stable_negative",
+      "association_lift_by_partition": {
+        "full": -0.82139077,
+        "team_weekday": -0.82090766,
+        "team_weekend": -0.83551934
+      }
+    },
+    {
+      "rack_type": "angled_rail",
+      "bike_size": "standard",
+      "verdict": "stable_positive",
+      "association_lift_by_partition": {
+        "full": 0.25464898,
+        "team_weekday": 0.05100848,
+        "team_weekend": 0.70135855
+      }
+    },
+    {
+      "rack_type": "angled_rail",
+      "bike_size": "longtail",
+      "verdict": "stable_negative",
+      "association_lift_by_partition": {
+        "full": -0.43433316,
+        "team_weekday": -0.45508833,
+        "team_weekend": -0.37381786
+      }
+    },
+    {
+      "rack_type": "angled_rail",
+      "bike_size": "wide_cargo",
+      "verdict": "stable_negative",
+      "association_lift_by_partition": {
+        "full": -0.55837488,
+        "team_weekday": -0.5234344,
+        "team_weekend": -0.64491815
+      }
+    },
+    {
+      "rack_type": "standard_loop",
+      "bike_size": "folding",
+      "verdict": "stable_negative",
+      "association_lift_by_partition": {
+        "full": -0.6202811,
+        "team_weekday": -0.70613803,
+        "team_weekend": -0.34261114
+      }
+    },
+    {
+      "rack_type": "standard_loop",
+      "bike_size": "compact",
+      "verdict": "stable_negative",
+      "association_lift_by_partition": {
+        "full": -0.27594549,
+        "team_weekday": -0.38088877,
+        "team_weekend": -0.06461189
+      }
+    },
+    {
+      "rack_type": "standard_loop",
+      "bike_size": "standard",
+      "verdict": "stable_positive",
+      "association_lift_by_partition": {
+        "full": 0.90259428,
+        "team_weekday": 0.95472722,
+        "team_weekend": 0.67593163
+      }
+    },
+    {
+      "rack_type": "standard_loop",
+      "bike_size": "longtail",
+      "verdict": "stable_negative",
+      "association_lift_by_partition": {
+        "full": -0.31110063,
+        "team_weekday": -0.33010613,
+        "team_weekend": -0.29851403
+      }
+    },
+    {
+      "rack_type": "standard_loop",
+      "bike_size": "wide_cargo",
+      "verdict": "stable_negative",
+      "association_lift_by_partition": {
+        "full": -0.60454747,
+        "team_weekday": -0.60926623,
+        "team_weekend": -0.55158122
+      }
+    },
+    {
+      "rack_type": "cargo_bay",
+      "bike_size": "folding",
+      "verdict": "stable_negative",
+      "association_lift_by_partition": {
+        "full": -0.84910076,
+        "team_weekday": -0.83350284,
+        "team_weekend": -0.87340643
+      }
+    },
+    {
+      "rack_type": "cargo_bay",
+      "bike_size": "compact",
+      "verdict": "stable_negative",
+      "association_lift_by_partition": {
+        "full": -0.81191957,
+        "team_weekday": -0.79055601,
+        "team_weekend": -0.85123466
+      }
+    },
+    {
+      "rack_type": "cargo_bay",
+      "bike_size": "standard",
+      "verdict": "stable_negative",
+      "association_lift_by_partition": {
+        "full": -0.39261519,
+        "team_weekday": -0.46363775,
+        "team_weekend": -0.23622642
+      }
+    },
+    {
+      "rack_type": "cargo_bay",
+      "bike_size": "longtail",
+      "verdict": "stable_positive",
+      "association_lift_by_partition": {
+        "full": 1.39252783,
+        "team_weekday": 1.40911607,
+        "team_weekend": 1.36392859
+      }
+    },
+    {
+      "rack_type": "cargo_bay",
+      "bike_size": "wide_cargo",
+      "verdict": "stable_positive",
+      "association_lift_by_partition": {
+        "full": 1.66981868,
+        "team_weekday": 1.69721496,
+        "team_weekend": 1.61972973
+      }
+    }
+  ],
+  "pairings_one_to_one_per_site": [
+    {
+      "site": "library_lane",
+      "selected_rack_type": "compact_post",
+      "target_size": "compact",
+      "association_lift": 0.7720552,
+      "side_clearance_margin_cm": 25,
+      "clearance_fits": true,
+      "envelope_confirms": "compact_post",
+      "envelope_matches_plan": true,
+      "feasible_alternatives": [
+        {
+          "rack_type": "angled_rail",
+          "association_lift": 0.13429407,
+          "required_width_cm": 90,
+          "available_width_cm": 95
+        }
+      ],
+      "non_unique": true,
+      "supporting_cell_signs": [
+        {
+          "rack_type": "compact_post",
+          "bike_size": "folding",
+          "verdict": "stable_positive"
+        },
+        {
+          "rack_type": "compact_post",
+          "bike_size": "compact",
+          "verdict": "stable_positive"
+        },
+        {
+          "rack_type": "compact_post",
+          "bike_size": "standard",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "compact_post",
+          "bike_size": "longtail",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "compact_post",
+          "bike_size": "wide_cargo",
+          "verdict": "stable_negative"
+        }
+      ]
+    },
+    {
+      "site": "plaza_edge",
+      "selected_rack_type": "cargo_bay",
+      "target_size": "longtail",
+      "association_lift": 0.71969863,
+      "side_clearance_margin_cm": 15,
+      "clearance_fits": true,
+      "envelope_confirms": "cargo_bay",
+      "envelope_matches_plan": true,
+      "feasible_alternatives": [],
+      "non_unique": false,
+      "supporting_cell_signs": [
+        {
+          "rack_type": "cargo_bay",
+          "bike_size": "folding",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "cargo_bay",
+          "bike_size": "compact",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "cargo_bay",
+          "bike_size": "standard",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "cargo_bay",
+          "bike_size": "longtail",
+          "verdict": "stable_positive"
+        },
+        {
+          "rack_type": "cargo_bay",
+          "bike_size": "wide_cargo",
+          "verdict": "stable_positive"
+        }
+      ]
+    },
+    {
+      "site": "hall_north",
+      "selected_rack_type": "standard_loop",
+      "target_size": "standard",
+      "association_lift": 0.33765564,
+      "side_clearance_margin_cm": 15,
+      "clearance_fits": true,
+      "envelope_confirms": "standard_loop",
+      "envelope_matches_plan": true,
+      "feasible_alternatives": [
+        {
+          "rack_type": "angled_rail",
+          "association_lift": 0.09896825,
+          "required_width_cm": 90,
+          "available_width_cm": 120
+        }
+      ],
+      "non_unique": true,
+      "supporting_cell_signs": [
+        {
+          "rack_type": "standard_loop",
+          "bike_size": "folding",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "standard_loop",
+          "bike_size": "compact",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "standard_loop",
+          "bike_size": "standard",
+          "verdict": "stable_positive"
+        },
+        {
+          "rack_type": "standard_loop",
+          "bike_size": "longtail",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "standard_loop",
+          "bike_size": "wide_cargo",
+          "verdict": "stable_negative"
+        }
+      ]
+    },
+    {
+      "site": "clinic_back",
+      "selected_rack_type": "compact_post",
+      "target_size": "folding",
+      "association_lift": 0.70679235,
+      "side_clearance_margin_cm": 32,
+      "clearance_fits": true,
+      "envelope_confirms": "compact_post",
+      "envelope_matches_plan": true,
+      "feasible_alternatives": [
+        {
+          "rack_type": "angled_rail",
+          "association_lift": 0.11887984,
+          "required_width_cm": 90,
+          "available_width_cm": 102
+        }
+      ],
+      "non_unique": true,
+      "supporting_cell_signs": [
+        {
+          "rack_type": "compact_post",
+          "bike_size": "folding",
+          "verdict": "stable_positive"
+        },
+        {
+          "rack_type": "compact_post",
+          "bike_size": "compact",
+          "verdict": "stable_positive"
+        },
+        {
+          "rack_type": "compact_post",
+          "bike_size": "standard",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "compact_post",
+          "bike_size": "longtail",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "compact_post",
+          "bike_size": "wide_cargo",
+          "verdict": "stable_negative"
+        }
+      ]
+    },
+    {
+      "site": "market_west",
+      "selected_rack_type": "cargo_bay",
+      "target_size": "longtail",
+      "association_lift": 0.65167797,
+      "side_clearance_margin_cm": 65,
+      "clearance_fits": true,
+      "envelope_confirms": "cargo_bay",
+      "envelope_matches_plan": true,
+      "feasible_alternatives": [],
+      "non_unique": false,
+      "supporting_cell_signs": [
+        {
+          "rack_type": "cargo_bay",
+          "bike_size": "folding",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "cargo_bay",
+          "bike_size": "compact",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "cargo_bay",
+          "bike_size": "standard",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "cargo_bay",
+          "bike_size": "longtail",
+          "verdict": "stable_positive"
+        },
+        {
+          "rack_type": "cargo_bay",
+          "bike_size": "wide_cargo",
+          "verdict": "stable_positive"
+        }
+      ]
+    },
+    {
+      "site": "studio_row",
+      "selected_rack_type": "standard_loop",
+      "target_size": "standard",
+      "association_lift": 0.31274159,
+      "side_clearance_margin_cm": 44,
+      "clearance_fits": true,
+      "envelope_confirms": "standard_loop",
+      "envelope_matches_plan": true,
+      "feasible_alternatives": [
+        {
+          "rack_type": "angled_rail",
+          "association_lift": 0.07858738,
+          "required_width_cm": 90,
+          "available_width_cm": 149
+        }
+      ],
+      "non_unique": true,
+      "supporting_cell_signs": [
+        {
+          "rack_type": "standard_loop",
+          "bike_size": "folding",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "standard_loop",
+          "bike_size": "compact",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "standard_loop",
+          "bike_size": "standard",
+          "verdict": "stable_positive"
+        },
+        {
+          "rack_type": "standard_loop",
+          "bike_size": "longtail",
+          "verdict": "stable_negative"
+        },
+        {
+          "rack_type": "standard_loop",
+          "bike_size": "wide_cargo",
+          "verdict": "stable_negative"
+        }
+      ]
+    }
+  ],
+  "rack_type_slots": {
+    "compact_post": 2,
+    "cargo_bay": 2,
+    "standard_loop": 2
+  },
+  "non_uniqueness": {
+    "present": true,
+    "note": "clinic_back/library_lane/hall_north/studio_row each have a second eligible rack (angled_rail) with positive score; capacity=5 plan defers studio_row. The signed map is the fair-rotation optimum under capacity=6, not a unique solution; per protocol non-unique pairings remain signable.",
+    "capacity_5_plan": {
+      "items": [
+        {
+          "id": "library_lane:compact_post",
+          "site": "library_lane",
+          "rack_type": "compact_post",
+          "target_size": "compact",
+          "association_lift": 0.7720552,
+          "side_clearance_margin_cm": 25
+        },
+        {
+          "id": "plaza_edge:cargo_bay",
+          "site": "plaza_edge",
+          "rack_type": "cargo_bay",
+          "target_size": "longtail",
+          "association_lift": 0.71969863,
+          "side_clearance_margin_cm": 15
+        },
+        {
+          "id": "hall_north:standard_loop",
+          "site": "hall_north",
+          "rack_type": "standard_loop",
+          "target_size": "standard",
+          "association_lift": 0.33765564,
+          "side_clearance_margin_cm": 15
+        },
+        {
+          "id": "clinic_back:compact_post",
+          "site": "clinic_back",
+          "rack_type": "compact_post",
+          "target_size": "folding",
+          "association_lift": 0.70679235,
+          "side_clearance_margin_cm": 32
+        },
+        {
+          "id": "market_west:cargo_bay",
+          "site": "market_west",
+          "rack_type": "cargo_bay",
+          "target_size": "longtail",
+          "association_lift": 0.65167797,
+          "side_clearance_margin_cm": 65
+        }
+      ],
+      "capacity_unit": "one_rack_trial_at_one_site",
+      "rack_type_slots": {
+        "compact_post": 2,
+        "cargo_bay": 2,
+        "standard_loop": 1
+      },
+      "unused_slots": 0,
+      "deferred_sites": [
+        "studio_row"
+      ],
+      "no_supported_rack_sites": []
+    }
+  },
+  "pending_items": {
+    "sign_unstable_rack_size_cells": [
+      {
+        "rack_type": "angled_rail",
+        "bike_size": "folding",
+        "association_lift_by_partition": {
+          "full": 0.13344124,
+          "team_weekday": 0.37436712,
+          "team_weekend": -0.30497939
+        },
+        "signs": {
+          "full": 1,
+          "team_weekday": 1,
+          "team_weekend": -1
+        },
+        "verdict": "mixed_or_zero",
+        "sign_consistent": false
+      },
+      {
+        "rack_type": "angled_rail",
+        "bike_size": "compact",
+        "association_lift_by_partition": {
+          "full": 0.17905047,
+          "team_weekday": 0.32137161,
+          "team_weekend": -0.02259253
+        },
+        "signs": {
+          "full": 1,
+          "team_weekday": 1,
+          "team_weekend": -1
+        },
+        "verdict": "mixed_or_zero",
+        "sign_consistent": false
+      }
+    ],
+    "site_rack_review_ids": [
+      "clinic_back:standard_loop",
+      "clinic_back:cargo_bay",
+      "hall_north:compact_post",
+      "hall_north:cargo_bay",
+      "library_lane:standard_loop",
+      "library_lane:cargo_bay",
+      "market_west:compact_post",
+      "market_west:angled_rail",
+      "market_west:standard_loop",
+      "plaza_edge:compact_post",
+      "plaza_edge:angled_rail",
+      "plaza_edge:standard_loop",
+      "studio_row:compact_post",
+      "studio_row:cargo_bay"
+    ],
+    "site_rack_review_count": 14,
+    "uncomputable_cases": [
+      {
+        "case": "api-batch-clue-pending-uncomputable-w39",
+        "api_run_id": "ef3319fb-a1f7-4860-b5d0-cfa4056386a0",
+        "state": "failed",
+        "failure": "Rack type or bicycle size is outside the survey catalog.",
+        "disposition": "待查"
+      }
+    ]
+  },
+  "dispute_history": [
+    {
+      "dispute_id": "DISP-w39-teams-raw-01",
+      "reason": "choice_conflict: teams confirm different racks for the same site(s)",
+      "status": "resolved",
+      "opened_at": "2026-12-02T20:45:44Z",
+      "resolved_at": "2026-12-02T20:45:45Z",
+      "resolution": "以180行全场合并观测为准重算二维CA：market_west 配 cargo_bay（全场 lift=+0.652、工作日队 +0.835；cargo_bay×longtail/wide_cargo 在三种CA中同正且强）；周末队因该点轮换仅调查 compact_post/standard_loop 两架，其 standard_loop(+0.120)/angled_rail(+0.117)/cargo_bay(+0.109) 近似并列，证据不足，原笔据保留于争议登记。"
+    }
+  ],
+  "api_system_of_record": {
+    "api_run_id": "5ece0b66-03ad-4d43-bd66-9f5d35ae7601",
+    "api_review_verdict": "approve",
+    "api_reviewer": "reviewer",
+    "api_review_note": "二维对应分析保留惯量0.9896≥0.82验收门槛；四类架型×五类尺寸的关联符号稳定一致；24条点位候选中宽度不足/观察不足/匹配非正的记录已列入handoff.review_ids待查，配对不唯一处按公平轮换规则保留；准予签发并发布点位卡。",
+    "release_dataset_sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7"
+  },
+  "clue_snapshot": {
+    "schema": "pair-ledger/clue-set/v1",
+    "case_id": "w39-reconciled",
+    "title": "W39 两队核清后的 reconcile 线索快照",
+    "description": "两队原始笔据完整留档于 w39-teams-raw.json 与 disputes 登记；核清以180行全场合并观测（输入SHA见下）为准重算二维CA：market_west 争议依完整证据裁定 cargo_bay（工作日队 lift=+0.835、全场 lift=+0.652，支撑格 cargo_bay×longtail/wide_cargo 三算同正；周末子集因该点仅轮换调查 compact_post/standard_loop 两架而偏向 standard_loop +0.120，且与 angled_rail +0.117、cargo_bay +0.109 近似并列，证据不足）。",
+    "field_sites": [
+      "library_lane",
+      "hall_north",
+      "market_west",
+      "plaza_edge",
+      "clinic_back",
+      "studio_row"
+    ],
+    "input_dataset_sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+    "supersedes_case": "w39-teams-raw",
+    "supersedes_clue_sha256": "3df186fbf6fae27a4e322ad5d154c00402936ff5398db953047a87e3eed72fbc",
+    "reconciliation_resolution": {
+      "market_west": "cargo_bay",
+      "rationale": "complete merged evidence and sign-stable cargo-size associations",
+      "resolution_note": "以180行全场合并观测为准重算二维CA：market_west 配 cargo_bay（全场 lift=+0.652、工作日队 +0.835；cargo_bay×longtail/wide_cargo 在三种CA中同正且强）；周末队因该点轮换仅调查 compact_post/standard_loop 两架，其 standard_loop(+0.120)/angled_rail(+0.117)/cargo_bay(+0.109) 近似并列，证据不足，原笔据保留于争议登记。",
+      "sign_unstable_cells_downgraded": [
+        "angled_rail×folding",
+        "angled_rail×compact"
+      ]
+    },
+    "clues": [
+      {
+        "clue_id": "CLUE-CELL-compact_post-folding",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "compact_post"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "folding"
+        },
+        "association_lift_2d": 1.47169221,
+        "sign": 1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_positive"
+      },
+      {
+        "clue_id": "CLUE-CELL-compact_post-compact",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "compact_post"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "compact"
+        },
+        "association_lift_2d": 1.04688486,
+        "sign": 1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_positive"
+      },
+      {
+        "clue_id": "CLUE-CELL-compact_post-standard",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "compact_post"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "standard"
+        },
+        "association_lift_2d": -0.67087132,
+        "sign": -1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_negative"
+      },
+      {
+        "clue_id": "CLUE-CELL-compact_post-longtail",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "compact_post"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "longtail"
+        },
+        "association_lift_2d": -0.90433387,
+        "sign": -1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_negative"
+      },
+      {
+        "clue_id": "CLUE-CELL-compact_post-wide_cargo",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "compact_post"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "wide_cargo"
+        },
+        "association_lift_2d": -0.82139077,
+        "sign": -1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_negative"
+      },
+      {
+        "clue_id": "CLUE-CELL-angled_rail-folding",
+        "kind": "rack_size_association",
+        "status": "pending_check",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "angled_rail"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "folding"
+        },
+        "association_lift_2d": 0.13344124,
+        "sign": 1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "mixed_or_zero"
+      },
+      {
+        "clue_id": "CLUE-CELL-angled_rail-compact",
+        "kind": "rack_size_association",
+        "status": "pending_check",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "angled_rail"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "compact"
+        },
+        "association_lift_2d": 0.17905047,
+        "sign": 1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "mixed_or_zero"
+      },
+      {
+        "clue_id": "CLUE-CELL-angled_rail-standard",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "angled_rail"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "standard"
+        },
+        "association_lift_2d": 0.25464898,
+        "sign": 1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_positive"
+      },
+      {
+        "clue_id": "CLUE-CELL-angled_rail-longtail",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "angled_rail"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "longtail"
+        },
+        "association_lift_2d": -0.43433316,
+        "sign": -1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_negative"
+      },
+      {
+        "clue_id": "CLUE-CELL-angled_rail-wide_cargo",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "angled_rail"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "wide_cargo"
+        },
+        "association_lift_2d": -0.55837488,
+        "sign": -1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_negative"
+      },
+      {
+        "clue_id": "CLUE-CELL-standard_loop-folding",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "standard_loop"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "folding"
+        },
+        "association_lift_2d": -0.6202811,
+        "sign": -1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_negative"
+      },
+      {
+        "clue_id": "CLUE-CELL-standard_loop-compact",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "standard_loop"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "compact"
+        },
+        "association_lift_2d": -0.27594549,
+        "sign": -1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_negative"
+      },
+      {
+        "clue_id": "CLUE-CELL-standard_loop-standard",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "standard_loop"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "standard"
+        },
+        "association_lift_2d": 0.90259428,
+        "sign": 1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_positive"
+      },
+      {
+        "clue_id": "CLUE-CELL-standard_loop-longtail",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "standard_loop"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "longtail"
+        },
+        "association_lift_2d": -0.31110063,
+        "sign": -1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_negative"
+      },
+      {
+        "clue_id": "CLUE-CELL-standard_loop-wide_cargo",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "standard_loop"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "wide_cargo"
+        },
+        "association_lift_2d": -0.60454747,
+        "sign": -1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_negative"
+      },
+      {
+        "clue_id": "CLUE-CELL-cargo_bay-folding",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "cargo_bay"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "folding"
+        },
+        "association_lift_2d": -0.84910076,
+        "sign": -1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_negative"
+      },
+      {
+        "clue_id": "CLUE-CELL-cargo_bay-compact",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "cargo_bay"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "compact"
+        },
+        "association_lift_2d": -0.81191957,
+        "sign": -1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_negative"
+      },
+      {
+        "clue_id": "CLUE-CELL-cargo_bay-standard",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "cargo_bay"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "standard"
+        },
+        "association_lift_2d": -0.39261519,
+        "sign": -1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_negative"
+      },
+      {
+        "clue_id": "CLUE-CELL-cargo_bay-longtail",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "cargo_bay"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "longtail"
+        },
+        "association_lift_2d": 1.39252783,
+        "sign": 1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_positive"
+      },
+      {
+        "clue_id": "CLUE-CELL-cargo_bay-wide_cargo",
+        "kind": "rack_size_association",
+        "status": "candidate",
+        "side_a": {
+          "dimension": "rack_type",
+          "value": "cargo_bay"
+        },
+        "side_b": {
+          "dimension": "bike_size",
+          "value": "wide_cargo"
+        },
+        "association_lift_2d": 1.66981868,
+        "sign": 1,
+        "source": "survey_ca_full_2d",
+        "sign_consistency": "stable_positive"
+      }
+    ],
+    "team_envelopes": [
+      {
+        "team_id": "reconciliation_office",
+        "label": "两队核清·值班核对（合并观测重算）",
+        "survey": "all",
+        "observation_partition": "full",
+        "row_count": 180,
+        "rows_sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+        "ca_retained_inertia_share": 0.98957901,
+        "confirmed_pairs": [
+          {
+            "site": "library_lane",
+            "rack_type": "compact_post",
+            "target_size": "compact",
+            "basis_association_lift": 0.7720552,
+            "clearance_margin_cm": 25
+          },
+          {
+            "site": "plaza_edge",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "basis_association_lift": 0.71969863,
+            "clearance_margin_cm": 15
+          },
+          {
+            "site": "hall_north",
+            "rack_type": "standard_loop",
+            "target_size": "standard",
+            "basis_association_lift": 0.33765564,
+            "clearance_margin_cm": 15
+          },
+          {
+            "site": "clinic_back",
+            "rack_type": "compact_post",
+            "target_size": "folding",
+            "basis_association_lift": 0.70679235,
+            "clearance_margin_cm": 32
+          },
+          {
+            "site": "market_west",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "basis_association_lift": 0.65167797,
+            "clearance_margin_cm": 65
+          },
+          {
+            "site": "studio_row",
+            "rack_type": "standard_loop",
+            "target_size": "standard",
+            "basis_association_lift": 0.31274159,
+            "clearance_margin_cm": 44
+          }
+        ],
+        "preserved_submissions": [
+          "team_weekday",
+          "team_weekend"
+        ]
+      }
+    ],
+    "ca_partitions": [
+      "full",
+      "team_weekday",
+      "team_weekend"
+    ],
+    "protocol_rules": {
+      "dimensions": 2,
+      "gate_threshold": 0.82,
+      "sign_rule": "same rack x size association sign across feasible CA cases must be uniform",
+      "coverage_dispute_rule": "union of concurrent confirmed pairs must cover every field site"
+    },
+    "clue_set_sha256": "233e8792a7a348c484124c1405cfffaa9079d56d1b4b0a773192219134391c9a"
+  },
+  "clue_set_sha256": "233e8792a7a348c484124c1405cfffaa9079d56d1b4b0a773192219134391c9a"
+}

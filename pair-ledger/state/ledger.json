@@ -1,0 +1,381 @@
+{
+  "schema": "pair-ledger/events/v1",
+  "events": [
+    {
+      "seq": 1,
+      "ts": "2026-12-02T20:45:44Z",
+      "kind": "clue_sets_built",
+      "canonical_rows": 180,
+      "dataset_sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+      "raw": "3df186fbf6fae27a4e322ad5d154c00402936ff5398db953047a87e3eed72fbc",
+      "reconciled": "233e8792a7a348c484124c1405cfffaa9079d56d1b4b0a773192219134391c9a",
+      "drill": "879efdbbd54fb17678c233e272d993550046644e338f09c0f9abdafe904ae2da"
+    },
+    {
+      "seq": 2,
+      "ts": "2026-12-02T20:45:44Z",
+      "kind": "stage_completed",
+      "case_id": "w39-teams-raw",
+      "stage": "load_clues",
+      "clue_sha256": "3df186fbf6fae27a4e322ad5d154c00402936ff5398db953047a87e3eed72fbc"
+    },
+    {
+      "seq": 3,
+      "ts": "2026-12-02T20:45:44Z",
+      "kind": "stage_completed",
+      "case_id": "w39-teams-raw",
+      "stage": "ca_analysis",
+      "clue_sha256": "3df186fbf6fae27a4e322ad5d154c00402936ff5398db953047a87e3eed72fbc"
+    },
+    {
+      "seq": 4,
+      "ts": "2026-12-02T20:45:44Z",
+      "kind": "stage_completed",
+      "case_id": "w39-teams-raw",
+      "stage": "sign_audit",
+      "clue_sha256": "3df186fbf6fae27a4e322ad5d154c00402936ff5398db953047a87e3eed72fbc"
+    },
+    {
+      "seq": 5,
+      "ts": "2026-12-02T20:45:44Z",
+      "kind": "stage_completed",
+      "case_id": "w39-teams-raw",
+      "stage": "team_rules",
+      "clue_sha256": "3df186fbf6fae27a4e322ad5d154c00402936ff5398db953047a87e3eed72fbc"
+    },
+    {
+      "seq": 6,
+      "ts": "2026-12-02T20:45:44Z",
+      "kind": "dispute_opened",
+      "dispute_id": "DISP-w39-teams-raw-01",
+      "case_id": "w39-teams-raw",
+      "reason": "choice_conflict: teams confirm different racks for the same site(s)"
+    },
+    {
+      "seq": 7,
+      "ts": "2026-12-02T20:45:44Z",
+      "kind": "signing_suspended",
+      "case_id": "w39-teams-raw",
+      "dispute_id": "DISP-w39-teams-raw-01",
+      "reason": "choice_conflict",
+      "clue_sha256": "3df186fbf6fae27a4e322ad5d154c00402936ff5398db953047a87e3eed72fbc"
+    },
+    {
+      "seq": 8,
+      "ts": "2026-12-02T20:45:44Z",
+      "kind": "stage_completed",
+      "case_id": "w39-teams-raw",
+      "stage": "sign_conclusion",
+      "clue_sha256": "3df186fbf6fae27a4e322ad5d154c00402936ff5398db953047a87e3eed72fbc"
+    },
+    {
+      "seq": 9,
+      "ts": "2026-12-02T20:45:44Z",
+      "kind": "stage_completed",
+      "case_id": "w39-reconciled",
+      "stage": "load_clues",
+      "clue_sha256": "233e8792a7a348c484124c1405cfffaa9079d56d1b4b0a773192219134391c9a"
+    },
+    {
+      "seq": 10,
+      "ts": "2026-12-02T20:45:44Z",
+      "kind": "stage_completed",
+      "case_id": "w39-reconciled",
+      "stage": "ca_analysis",
+      "clue_sha256": "233e8792a7a348c484124c1405cfffaa9079d56d1b4b0a773192219134391c9a"
+    },
+    {
+      "seq": 11,
+      "ts": "2026-12-02T20:45:44Z",
+      "kind": "simulated_interruption",
+      "case_id": "w39-reconciled",
+      "stage": "ca_analysis",
+      "clue_sha256": "233e8792a7a348c484124c1405cfffaa9079d56d1b4b0a773192219134391c9a",
+      "note": "--crash-after 注入的计算中断"
+    },
+    {
+      "seq": 12,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_resumed",
+      "case_id": "w39-reconciled",
+      "stage": "load_clues",
+      "clue_sha256": "233e8792a7a348c484124c1405cfffaa9079d56d1b4b0a773192219134391c9a"
+    },
+    {
+      "seq": 13,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_resumed",
+      "case_id": "w39-reconciled",
+      "stage": "ca_analysis",
+      "clue_sha256": "233e8792a7a348c484124c1405cfffaa9079d56d1b4b0a773192219134391c9a"
+    },
+    {
+      "seq": 14,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "w39-reconciled",
+      "stage": "sign_audit",
+      "clue_sha256": "233e8792a7a348c484124c1405cfffaa9079d56d1b4b0a773192219134391c9a"
+    },
+    {
+      "seq": 15,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "w39-reconciled",
+      "stage": "team_rules",
+      "clue_sha256": "233e8792a7a348c484124c1405cfffaa9079d56d1b4b0a773192219134391c9a"
+    },
+    {
+      "seq": 16,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "dispute_resolved",
+      "dispute_id": "DISP-w39-teams-raw-01",
+      "resolution": "以180行全场合并观测为准重算二维CA：market_west 配 cargo_bay（全场 lift=+0.652、工作日队 +0.835；cargo_bay×longtail/wide_cargo 在三种CA中同正且强）；周末队因该点轮换仅调查 compact_post/standard_loop 两架，其 standard_loop(+0.120)/angled_rail(+0.117)/cargo_bay(+0.109) 近似并列，证据不足，原笔据保留于争议登记。"
+    },
+    {
+      "seq": 17,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "conclusion_signed",
+      "conclusion_id": "W39-RECONCILED-SIGN-20261202T204545-233e8792",
+      "case_id": "w39-reconciled",
+      "clue_sha256": "233e8792a7a348c484124c1405cfffaa9079d56d1b4b0a773192219134391c9a",
+      "pairing_count": 6,
+      "gate": 0.98957901,
+      "path": "/workspace/pair-ledger/state/signed/signed_conclusion_w39-reconciled.json"
+    },
+    {
+      "seq": 18,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "w39-reconciled",
+      "stage": "sign_conclusion",
+      "clue_sha256": "233e8792a7a348c484124c1405cfffaa9079d56d1b4b0a773192219134391c9a"
+    },
+    {
+      "seq": 19,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "drill-coverage-gap",
+      "stage": "load_clues",
+      "clue_sha256": "879efdbbd54fb17678c233e272d993550046644e338f09c0f9abdafe904ae2da"
+    },
+    {
+      "seq": 20,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "drill-coverage-gap",
+      "stage": "ca_analysis",
+      "clue_sha256": "879efdbbd54fb17678c233e272d993550046644e338f09c0f9abdafe904ae2da"
+    },
+    {
+      "seq": 21,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "drill-coverage-gap",
+      "stage": "team_rules",
+      "clue_sha256": "879efdbbd54fb17678c233e272d993550046644e338f09c0f9abdafe904ae2da"
+    },
+    {
+      "seq": 22,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "dispute_opened",
+      "dispute_id": "DISP-drill-coverage-gap-02",
+      "case_id": "drill-coverage-gap",
+      "reason": "coverage_gap: union covers 5/6 sites; missing=['studio_row']"
+    },
+    {
+      "seq": 23,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "signing_suspended",
+      "case_id": "drill-coverage-gap",
+      "dispute_id": "DISP-drill-coverage-gap-02",
+      "reason": "coverage_gap",
+      "clue_sha256": "879efdbbd54fb17678c233e272d993550046644e338f09c0f9abdafe904ae2da"
+    },
+    {
+      "seq": 24,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "drill-coverage-gap",
+      "stage": "sign_conclusion",
+      "clue_sha256": "879efdbbd54fb17678c233e272d993550046644e338f09c0f9abdafe904ae2da"
+    },
+    {
+      "seq": 25,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "changed_clue_built",
+      "case_id": "w39-reconciled-changed",
+      "clue_sha256": "5bc4f576ab0881c4411226d8f2dd00d0f6dcc90d275403e8f2e27b5fa7ea099e",
+      "based_on": "w39-reconciled.json"
+    },
+    {
+      "seq": 26,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "w39-reconciled-changed",
+      "stage": "load_clues",
+      "clue_sha256": "5bc4f576ab0881c4411226d8f2dd00d0f6dcc90d275403e8f2e27b5fa7ea099e"
+    },
+    {
+      "seq": 27,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "w39-reconciled-changed",
+      "stage": "ca_analysis",
+      "clue_sha256": "5bc4f576ab0881c4411226d8f2dd00d0f6dcc90d275403e8f2e27b5fa7ea099e"
+    },
+    {
+      "seq": 28,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "w39-reconciled-changed",
+      "stage": "sign_audit",
+      "clue_sha256": "5bc4f576ab0881c4411226d8f2dd00d0f6dcc90d275403e8f2e27b5fa7ea099e"
+    },
+    {
+      "seq": 29,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "w39-reconciled-changed",
+      "stage": "team_rules",
+      "clue_sha256": "5bc4f576ab0881c4411226d8f2dd00d0f6dcc90d275403e8f2e27b5fa7ea099e"
+    },
+    {
+      "seq": 30,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "conclusion_signed",
+      "conclusion_id": "W39-RECONCILED-CHANGED-SIGN-20261202T204545-5bc4f576",
+      "case_id": "w39-reconciled-changed",
+      "clue_sha256": "5bc4f576ab0881c4411226d8f2dd00d0f6dcc90d275403e8f2e27b5fa7ea099e",
+      "pairing_count": 6,
+      "gate": 0.98957901,
+      "path": "/workspace/pair-ledger/state/signed/signed_conclusion_w39-reconciled-changed.json"
+    },
+    {
+      "seq": 31,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "w39-reconciled-changed",
+      "stage": "sign_conclusion",
+      "clue_sha256": "5bc4f576ab0881c4411226d8f2dd00d0f6dcc90d275403e8f2e27b5fa7ea099e"
+    },
+    {
+      "seq": 32,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "resume-change-demo",
+      "stage": "load_clues",
+      "clue_sha256": "bd707333ad0d41acc3fa547efa9ee9b5f7e8a0c2e147d0fc291904502a3bd848"
+    },
+    {
+      "seq": 33,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "resume-change-demo",
+      "stage": "ca_analysis",
+      "clue_sha256": "bd707333ad0d41acc3fa547efa9ee9b5f7e8a0c2e147d0fc291904502a3bd848"
+    },
+    {
+      "seq": 34,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "resume-change-demo",
+      "stage": "sign_audit",
+      "clue_sha256": "bd707333ad0d41acc3fa547efa9ee9b5f7e8a0c2e147d0fc291904502a3bd848"
+    },
+    {
+      "seq": 35,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "resume-change-demo",
+      "stage": "team_rules",
+      "clue_sha256": "bd707333ad0d41acc3fa547efa9ee9b5f7e8a0c2e147d0fc291904502a3bd848"
+    },
+    {
+      "seq": 36,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "conclusion_signed",
+      "conclusion_id": "RESUME-CHANGE-DEMO-SIGN-20261202T204545-bd707333",
+      "case_id": "resume-change-demo",
+      "clue_sha256": "bd707333ad0d41acc3fa547efa9ee9b5f7e8a0c2e147d0fc291904502a3bd848",
+      "pairing_count": 6,
+      "gate": 0.98957901,
+      "path": "/workspace/pair-ledger/state/signed/signed_conclusion_resume-change-demo.json"
+    },
+    {
+      "seq": 37,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "resume-change-demo",
+      "stage": "sign_conclusion",
+      "clue_sha256": "bd707333ad0d41acc3fa547efa9ee9b5f7e8a0c2e147d0fc291904502a3bd848"
+    },
+    {
+      "seq": 38,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "checkpoint_invalidated",
+      "case_id": "resume-change-demo",
+      "old_clue_sha256": "bd707333ad0d41acc3fa547efa9ee9b5f7e8a0c2e147d0fc291904502a3bd848",
+      "new_clue_sha256": "ec5886cc898a0b983a148b981c2b2e349d44a03e0d3e30d92fdfbf32151af153"
+    },
+    {
+      "seq": 39,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "resume-change-demo",
+      "stage": "load_clues",
+      "clue_sha256": "ec5886cc898a0b983a148b981c2b2e349d44a03e0d3e30d92fdfbf32151af153"
+    },
+    {
+      "seq": 40,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "resume-change-demo",
+      "stage": "ca_analysis",
+      "clue_sha256": "ec5886cc898a0b983a148b981c2b2e349d44a03e0d3e30d92fdfbf32151af153"
+    },
+    {
+      "seq": 41,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "resume-change-demo",
+      "stage": "sign_audit",
+      "clue_sha256": "ec5886cc898a0b983a148b981c2b2e349d44a03e0d3e30d92fdfbf32151af153"
+    },
+    {
+      "seq": 42,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "resume-change-demo",
+      "stage": "team_rules",
+      "clue_sha256": "ec5886cc898a0b983a148b981c2b2e349d44a03e0d3e30d92fdfbf32151af153"
+    },
+    {
+      "seq": 43,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "conclusion_signed",
+      "conclusion_id": "RESUME-CHANGE-DEMO-SIGN-20261202T204545-ec5886cc",
+      "case_id": "resume-change-demo",
+      "clue_sha256": "ec5886cc898a0b983a148b981c2b2e349d44a03e0d3e30d92fdfbf32151af153",
+      "pairing_count": 6,
+      "gate": 0.98957901,
+      "path": "/workspace/pair-ledger/state/signed/signed_conclusion_resume-change-demo.json"
+    },
+    {
+      "seq": 44,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "stage_completed",
+      "case_id": "resume-change-demo",
+      "stage": "sign_conclusion",
+      "clue_sha256": "ec5886cc898a0b983a148b981c2b2e349d44a03e0d3e30d92fdfbf32151af153"
+    },
+    {
+      "seq": 45,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "resume_change_demo_ok",
+      "ok": true,
+      "h1": "bd707333ad0d41ac",
+      "h2": "ec5886cc898a0b98"
+    }
+  ]
+}

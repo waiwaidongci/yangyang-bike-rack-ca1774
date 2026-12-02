@@ -1,0 +1,364 @@
+{
+  "base": "http://127.0.0.1:19304",
+  "steps": [
+    {
+      "step": "canonical_fingerprint",
+      "ts": "2026-12-02T20:34:35+0000",
+      "rows": 180,
+      "dataset_sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7"
+    },
+    {
+      "step": "login",
+      "ts": "2026-12-02T20:34:35+0000",
+      "user": "analyst",
+      "role": "analyst",
+      "token_len": 228
+    },
+    {
+      "step": "login",
+      "ts": "2026-12-02T20:34:35+0000",
+      "user": "reviewer",
+      "role": "reviewer",
+      "token_len": 228
+    },
+    {
+      "step": "login",
+      "ts": "2026-12-02T20:34:35+0000",
+      "user": "reader",
+      "role": "reader",
+      "token_len": 228
+    },
+    {
+      "step": "seeded_dataset",
+      "ts": "2026-12-02T20:34:35+0000",
+      "dataset_id": "3b2c9160-a4c6-45c0-9dc8-2f7c379a4cc2",
+      "name": "haixing-bike-rack-pilot-w39.json",
+      "checksum": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+      "row_count": 180
+    },
+    {
+      "step": "submit_run_2d",
+      "ts": "2026-12-02T20:34:35+0000",
+      "run_id": "5ece0b66-03ad-4d43-bd66-9f5d35ae7601",
+      "state": "queued",
+      "key": "w39-ca-2d-signed-v1"
+    },
+    {
+      "step": "ca_2d_result",
+      "ts": "2026-12-02T20:34:35+0000",
+      "retained_inertia_share": 0.98957901,
+      "total_inertia": 0.64963435,
+      "inertia_by_axis": [
+        0.45829307,
+        0.18457146,
+        0.00676983
+      ],
+      "gate": {
+        "action": "release_bike_rack_pilot_cards",
+        "metric": "retained_inertia_share",
+        "eligible": true,
+        "observed": 0.98957901,
+        "operator": ">=",
+        "threshold": 0.82,
+        "review_ids": [
+          "clinic_back:standard_loop",
+          "clinic_back:cargo_bay",
+          "hall_north:compact_post",
+          "hall_north:cargo_bay",
+          "library_lane:standard_loop",
+          "library_lane:cargo_bay",
+          "market_west:compact_post",
+          "market_west:angled_rail",
+          "market_west:standard_loop",
+          "plaza_edge:compact_post",
+          "plaza_edge:angled_rail",
+          "plaza_edge:standard_loop",
+          "studio_row:compact_post",
+          "studio_row:cargo_bay"
+        ],
+        "success_action": "release_bike_rack_pilot_cards",
+        "fallback_action": "collect_rack_dimension_counts"
+      },
+      "review_item_count": 14
+    },
+    {
+      "step": "ca_1d_result",
+      "ts": "2026-12-02T20:34:35+0000",
+      "retained_inertia_share": 0.7054631,
+      "eligible": false
+    },
+    {
+      "step": "uncomputable_run",
+      "ts": "2026-12-02T20:34:35+0000",
+      "state": "failed",
+      "failure": "Rack type or bicycle size is outside the survey catalog."
+    },
+    {
+      "step": "revised_recompute",
+      "ts": "2026-12-02T20:34:36+0000",
+      "state": "succeeded",
+      "dataset_sha256": "74de88714dc13a627a065b0adb07972569fa9a4c3977f174030958e16106732d",
+      "metric": 0.98957901
+    },
+    {
+      "step": "review_signed",
+      "ts": "2026-12-02T20:34:36+0000",
+      "run_id": "5ece0b66-03ad-4d43-bd66-9f5d35ae7601",
+      "reviewer": "reviewer",
+      "verdict": "approve",
+      "created_at": "2026-12-02T20:34:36.263577Z",
+      "note": "二维对应分析保留惯量0.9896≥0.82验收门槛；四类架型×五类尺寸的关联符号稳定一致；24条点位候选中宽度不足/观察不足/匹配非正的记录已列入handoff.review_ids待查，配对不唯一处按公平轮换规则保留；准予签发并发布点位卡。"
+    },
+    {
+      "step": "release_readback",
+      "ts": "2026-12-02T20:34:36+0000",
+      "release_id": "5ece0b66-03ad-4d43-bd66-9f5d35ae7601",
+      "dataset_sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+      "artifact_columns": [
+        "id",
+        "site",
+        "rack_type",
+        "target_size",
+        "association_lift",
+        "available_width_cm",
+        "required_width_cm",
+        "size_share",
+        "site_visits",
+        "fits_clearance",
+        "review"
+      ],
+      "records": 24
+    },
+    {
+      "step": "placement_plan_cap_6",
+      "ts": "2026-12-02T20:34:36+0000",
+      "items": 6,
+      "rack_type_slots": {
+        "compact_post": 2,
+        "cargo_bay": 2,
+        "standard_loop": 2
+      },
+      "unused": 0,
+      "deferred": [],
+      "no_supported": []
+    },
+    {
+      "step": "placement_plan_cap_5",
+      "ts": "2026-12-02T20:34:36+0000",
+      "items": 5,
+      "rack_type_slots": {
+        "compact_post": 2,
+        "cargo_bay": 2,
+        "standard_loop": 1
+      },
+      "unused": 0,
+      "deferred": [
+        "studio_row"
+      ],
+      "no_supported": []
+    },
+    {
+      "step": "placement_plan_cap_0",
+      "ts": "2026-12-02T20:34:36+0000",
+      "items": 0,
+      "rack_type_slots": {},
+      "unused": 0,
+      "deferred": [
+        "library_lane",
+        "plaza_edge",
+        "clinic_back",
+        "market_west",
+        "hall_north",
+        "studio_row"
+      ],
+      "no_supported": []
+    }
+  ],
+  "assertions": [
+    {
+      "name": "unauthenticated_runs_401",
+      "ok": true,
+      "detail": "401"
+    },
+    {
+      "name": "seeded_batch_present",
+      "ok": true,
+      "detail": "{\"id\": \"3b2c9160-a4c6-45c0-9dc8-2f7c379a4cc2\", \"name\": \"haixing-bike-rack-pilot-w39.json\", \"checksum\": \"279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7\", \"row_count\": 180, \"created_at\": \"2026-12-02T20:31:59.281812Z\"}"
+    },
+    {
+      "name": "seeded_checksum_matches_canonical",
+      "ok": true,
+      "detail": "api=279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7 canonical=279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7"
+    },
+    {
+      "name": "submit_2d_status_202",
+      "ok": true,
+      "detail": "202 {\"id\":\"5ece0b66-03ad-4d43-bd66-9f5d35ae7601\",\"dataset_id\":\"3b2c9160-a4c6-45c0-9dc8-2f7c379a4cc2\",\"state\":\"queued\",\"parameters\":{\"dimensions\":2},\"attempts\":0,\"created_at\":\"2026-12-02T20:34:35.172766Z\","
+    },
+    {
+      "name": "idempotent_replay_same_run",
+      "ok": true,
+      "detail": "first=5ece0b66-03ad-4d43-bd66-9f5d35ae7601 replay=5ece0b66-03ad-4d43-bd66-9f5d35ae7601"
+    },
+    {
+      "name": "run2_succeeded",
+      "ok": true,
+      "detail": "state=succeeded failure=None"
+    },
+    {
+      "name": "gate_threshold_0.82_met",
+      "ok": true,
+      "detail": "share=0.98957901"
+    },
+    {
+      "name": "artifact_has_24_site_rack_records",
+      "ok": true,
+      "detail": "n=24"
+    },
+    {
+      "name": "report_binds_input_sha",
+      "ok": true,
+      "detail": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7"
+    },
+    {
+      "name": "1d_below_gate",
+      "ok": true,
+      "detail": "share=0.7054631"
+    },
+    {
+      "name": "reader_forbidden_submit_403",
+      "ok": true,
+      "detail": "403"
+    },
+    {
+      "name": "pending_batch_ingested_201",
+      "ok": true,
+      "detail": "201 {\"id\":\"a3d48031-b6ef-49c3-910b-b0d5cc583d47\",\"name\":\"clue-pending-uncomputable-w39.json\",\"checksum\":\"8672e038642ad5d8a83d0ac65d20b2cd28b6252679cc154e544ed1797015c84d\",\"row_count\":40,\"created_at\":\"2026"
+    },
+    {
+      "name": "uncomputable_run_failed_pending",
+      "ok": true,
+      "detail": "Rack type or bicycle size is outside the survey catalog."
+    },
+    {
+      "name": "revised_batch_ingested",
+      "ok": true,
+      "detail": "201 {\"id\":\"ac1c635a-b980-4dfa-95b5-7c9b81ef0c65\",\"name\":\"haixing-bike-rack-pilot-w39-clue-revised.json\",\"checksum\":\"74de88714dc13a627a065b0adb07972569fa9a4c3977f174030958e16106732d\",\"row_count\":180,\"creat"
+    },
+    {
+      "name": "revised_checksum_differs",
+      "ok": true,
+      "detail": "canonical=279b4655981c8d02 revised=74de88714dc13a62"
+    },
+    {
+      "name": "revised_run_succeeded_new_sha",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "width_change_does_not_alter_ca_inertia",
+      "ok": true,
+      "detail": "orig=0.98957901 revised=0.98957901"
+    },
+    {
+      "name": "duplicate_ids_rejected_422",
+      "ok": true,
+      "detail": "422"
+    },
+    {
+      "name": "min_rows_rejected_422",
+      "ok": true,
+      "detail": "422"
+    },
+    {
+      "name": "review_approve_200",
+      "ok": true,
+      "detail": "200 {\"verdict\":\"approve\",\"note\":\"二维对应分析保留惯量0.9896≥0.82验收门槛；四类架型×五类尺寸的关联符号稳定一致；24条点位候选中宽度不足/观察不足/匹配非正的记录已列入handoff.review_ids待查，配对不唯一处按公平轮换规则保留；准予签发并发布点位卡。\",\"run_id\":\"5ece0b66-03ad-4d43-bd66-9f5d35ae7601\","
+    },
+    {
+      "name": "review_repeat_idempotent",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "review_finalized_conflict_409",
+      "ok": true,
+      "detail": "409 None"
+    },
+    {
+      "name": "analyst_review_forbidden_403",
+      "ok": true,
+      "detail": "403"
+    },
+    {
+      "name": "release_reader_200",
+      "ok": true,
+      "detail": "200 {\"release_id\":\"5ece0b66-03ad-4d43-bd66-9f5d35ae7601\",\"resource\":\"rack-size-counts\",\"dataset_id\":\"3b2c9160-a4c6-45c0-9dc8-2f7c379a4cc2\",\"dataset_sha256\":\"279b4655981c8d028ae422becc9aa7902d46b100cbad669"
+    },
+    {
+      "name": "release_binds_signed_review",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "release_binds_clue_sha",
+      "ok": true,
+      "detail": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7"
+    },
+    {
+      "name": "release_handoff_gate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "release_csv_200",
+      "ok": true,
+      "detail": "200 first='id,site,rack_type,target_size,association_lift,available_wid'"
+    },
+    {
+      "name": "placements_capacity_6_200",
+      "ok": true,
+      "detail": "200 {\"items\":[{\"id\":\"library_lane:compact_post\",\"site\":\"library_lane\",\"rack_type\":\"compact_post\",\"target_size\":\"compact\",\"association_lift\":0.7720552,\"sid"
+    },
+    {
+      "name": "capacity_six_covers_six_sites",
+      "ok": true,
+      "detail": "items=6"
+    },
+    {
+      "name": "placements_capacity_5_200",
+      "ok": true,
+      "detail": "200 {\"items\":[{\"id\":\"library_lane:compact_post\",\"site\":\"library_lane\",\"rack_type\":\"compact_post\",\"target_size\":\"compact\",\"association_lift\":0.7720552,\"sid"
+    },
+    {
+      "name": "placements_capacity_0_200",
+      "ok": true,
+      "detail": "200 {\"items\":[],\"capacity_unit\":\"one_rack_trial_at_one_site\",\"rack_type_slots\":{},\"unused_slots\":0,\"deferred_sites\":[\"library_lane\",\"plaza_edge\",\"clinic_b"
+    },
+    {
+      "name": "capacity_zero_empty_items",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "unreviewed_release_blocked_409",
+      "ok": true,
+      "detail": "409"
+    }
+  ],
+  "artifacts": {
+    "canonical_rows.json": "/workspace/pair-ledger/artifacts/api/canonical_rows.json",
+    "run_w39_2d.json": "/workspace/pair-ledger/artifacts/api/run_w39_2d.json",
+    "run_w39_1d.json": "/workspace/pair-ledger/artifacts/api/run_w39_1d.json",
+    "batch_pending.json": "/workspace/pair-ledger/artifacts/api/batch_pending.json",
+    "run_pending_failed.json": "/workspace/pair-ledger/artifacts/api/run_pending_failed.json",
+    "run_w39_revised.json": "/workspace/pair-ledger/artifacts/api/run_w39_revised.json",
+    "review_approval.json": "/workspace/pair-ledger/artifacts/api/review_approval.json",
+    "signed_release_readback.json": "/workspace/pair-ledger/artifacts/api/signed_release_readback.json",
+    "haixing-w39-release.csv": "/workspace/pair-ledger/artifacts/api/haixing-w39-release.csv",
+    "placements_capacity_6.json": "/workspace/pair-ledger/artifacts/api/placements_capacity_6.json",
+    "placements_capacity_5.json": "/workspace/pair-ledger/artifacts/api/placements_capacity_5.json",
+    "placements_capacity_0.json": "/workspace/pair-ledger/artifacts/api/placements_capacity_0.json"
+  },
+  "ok": true
+}

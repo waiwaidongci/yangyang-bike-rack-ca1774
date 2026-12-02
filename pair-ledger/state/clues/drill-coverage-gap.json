@@ -1,0 +1,62 @@
+{
+  "schema": "pair-ledger/clue-set/v1",
+  "case_id": "drill-coverage-gap",
+  "title": "演练：两队并发确认合起来配不齐全场",
+  "drill": true,
+  "synthetic_envelopes": true,
+  "description": "协议演练输入：甲队并发确认3个点位，乙队并发确认2个不重叠点位，union=5/6，studio_row 无人配齐；按规则两笔都留争议、暂停签发。",
+  "field_sites": [
+    "library_lane",
+    "hall_north",
+    "market_west",
+    "plaza_edge",
+    "clinic_back",
+    "studio_row"
+  ],
+  "input_dataset_sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+  "clues": [],
+  "ca_partitions": [],
+  "team_envelopes": [
+    {
+      "team_id": "drill_team_alpha",
+      "label": "演练甲队",
+      "survey": "weekday",
+      "confirmed_pairs": [
+        {
+          "site": "library_lane",
+          "rack_type": "compact_post"
+        },
+        {
+          "site": "hall_north",
+          "rack_type": "standard_loop"
+        },
+        {
+          "site": "market_west",
+          "rack_type": "cargo_bay"
+        }
+      ]
+    },
+    {
+      "team_id": "drill_team_beta",
+      "label": "演练乙队",
+      "survey": "weekend",
+      "confirmed_pairs": [
+        {
+          "site": "plaza_edge",
+          "rack_type": "cargo_bay"
+        },
+        {
+          "site": "clinic_back",
+          "rack_type": "compact_post"
+        }
+      ]
+    }
+  ],
+  "protocol_rules": {
+    "dimensions": 2,
+    "gate_threshold": 0.82,
+    "sign_rule": "same rack x size association sign across feasible CA cases must be uniform",
+    "coverage_dispute_rule": "union of concurrent confirmed pairs must cover every field site"
+  },
+  "clue_set_sha256": "879efdbbd54fb17678c233e272d993550046644e338f09c0f9abdafe904ae2da"
+}

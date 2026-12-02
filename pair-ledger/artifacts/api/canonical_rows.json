@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "rack-count-001",
+    "site": "library_lane",
+    "rack_type": "compact_post",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 33,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-002",
+    "site": "library_lane",
+    "rack_type": "compact_post",
+    "bike_size": "folding",
+    "survey": "weekend",
+    "visits": 32,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-003",
+    "site": "library_lane",
+    "rack_type": "compact_post",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 29,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-004",
+    "site": "library_lane",
+    "rack_type": "compact_post",
+    "bike_size": "compact",
+    "survey": "weekend",
+    "visits": 27,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-005",
+    "site": "library_lane",
+    "rack_type": "compact_post",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-006",
+    "site": "library_lane",
+    "rack_type": "compact_post",
+    "bike_size": "standard",
+    "survey": "weekend",
+    "visits": 2,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-007",
+    "site": "library_lane",
+    "rack_type": "compact_post",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-008",
+    "site": "library_lane",
+    "rack_type": "compact_post",
+    "bike_size": "longtail",
+    "survey": "weekend",
+    "visits": 0,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-009",
+    "site": "library_lane",
+    "rack_type": "compact_post",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-010",
+    "site": "library_lane",
+    "rack_type": "compact_post",
+    "bike_size": "wide_cargo",
+    "survey": "weekend",
+    "visits": 0,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-011",
+    "site": "library_lane",
+    "rack_type": "angled_rail",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 14,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-012",
+    "site": "library_lane",
+    "rack_type": "angled_rail",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 23,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-013",
+    "site": "library_lane",
+    "rack_type": "angled_rail",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 6,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-014",
+    "site": "library_lane",
+    "rack_type": "angled_rail",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 0,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-015",
+    "site": "library_lane",
+    "rack_type": "angled_rail",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 0,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-016",
+    "site": "library_lane",
+    "rack_type": "standard_loop",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 6,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-017",
+    "site": "library_lane",
+    "rack_type": "standard_loop",
+    "bike_size": "folding",
+    "survey": "weekend",
+    "visits": 7,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-018",
+    "site": "library_lane",
+    "rack_type": "standard_loop",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 9,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-019",
+    "site": "library_lane",
+    "rack_type": "standard_loop",
+    "bike_size": "compact",
+    "survey": "weekend",
+    "visits": 7,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-020",
+    "site": "library_lane",
+    "rack_type": "standard_loop",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 16,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-021",
+    "site": "library_lane",
+    "rack_type": "standard_loop",
+    "bike_size": "standard",
+    "survey": "weekend",
+    "visits": 15,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-022",
+    "site": "library_lane",
+    "rack_type": "standard_loop",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-023",
+    "site": "library_lane",
+    "rack_type": "standard_loop",
+    "bike_size": "longtail",
+    "survey": "weekend",
+    "visits": 2,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-024",
+    "site": "library_lane",
+    "rack_type": "standard_loop",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-025",
+    "site": "library_lane",
+    "rack_type": "standard_loop",
+    "bike_size": "wide_cargo",
+    "survey": "weekend",
+    "visits": 0,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-026",
+    "site": "library_lane",
+    "rack_type": "cargo_bay",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-027",
+    "site": "library_lane",
+    "rack_type": "cargo_bay",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 3,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-028",
+    "site": "library_lane",
+    "rack_type": "cargo_bay",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 5,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-029",
+    "site": "library_lane",
+    "rack_type": "cargo_bay",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 5,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-030",
+    "site": "library_lane",
+    "rack_type": "cargo_bay",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 4,
+    "available_width_cm": 95
+  },
+  {
+    "id": "rack-count-031",
+    "site": "hall_north",
+    "rack_type": "compact_post",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 13,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-032",
+    "site": "hall_north",
+    "rack_type": "compact_post",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 11,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-033",
+    "site": "hall_north",
+    "rack_type": "compact_post",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 10,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-034",
+    "site": "hall_north",
+    "rack_type": "compact_post",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 0,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-035",
+    "site": "hall_north",
+    "rack_type": "compact_post",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-036",
+    "site": "hall_north",
+    "rack_type": "angled_rail",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 6,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-037",
+    "site": "hall_north",
+    "rack_type": "angled_rail",
+    "bike_size": "folding",
+    "survey": "weekend",
+    "visits": 6,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-038",
+    "site": "hall_north",
+    "rack_type": "angled_rail",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 9,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-039",
+    "site": "hall_north",
+    "rack_type": "angled_rail",
+    "bike_size": "compact",
+    "survey": "weekend",
+    "visits": 8,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-040",
+    "site": "hall_north",
+    "rack_type": "angled_rail",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 27,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-041",
+    "site": "hall_north",
+    "rack_type": "angled_rail",
+    "bike_size": "standard",
+    "survey": "weekend",
+    "visits": 27,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-042",
+    "site": "hall_north",
+    "rack_type": "angled_rail",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-043",
+    "site": "hall_north",
+    "rack_type": "angled_rail",
+    "bike_size": "longtail",
+    "survey": "weekend",
+    "visits": 1,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-044",
+    "site": "hall_north",
+    "rack_type": "angled_rail",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-045",
+    "site": "hall_north",
+    "rack_type": "angled_rail",
+    "bike_size": "wide_cargo",
+    "survey": "weekend",
+    "visits": 1,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-046",
+    "site": "hall_north",
+    "rack_type": "standard_loop",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-047",
+    "site": "hall_north",
+    "rack_type": "standard_loop",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 4,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-048",
+    "site": "hall_north",
+    "rack_type": "standard_loop",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 60,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-049",
+    "site": "hall_north",
+    "rack_type": "standard_loop",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-050",
+    "site": "hall_north",
+    "rack_type": "standard_loop",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 0,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-051",
+    "site": "hall_north",
+    "rack_type": "cargo_bay",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-052",
+    "site": "hall_north",
+    "rack_type": "cargo_bay",
+    "bike_size": "folding",
+    "survey": "weekend",
+    "visits": 2,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-053",
+    "site": "hall_north",
+    "rack_type": "cargo_bay",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-054",
+    "site": "hall_north",
+    "rack_type": "cargo_bay",
+    "bike_size": "compact",
+    "survey": "weekend",
+    "visits": 2,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-055",
+    "site": "hall_north",
+    "rack_type": "cargo_bay",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 16,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-056",
+    "site": "hall_north",
+    "rack_type": "cargo_bay",
+    "bike_size": "standard",
+    "survey": "weekend",
+    "visits": 16,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-057",
+    "site": "hall_north",
+    "rack_type": "cargo_bay",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 12,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-058",
+    "site": "hall_north",
+    "rack_type": "cargo_bay",
+    "bike_size": "longtail",
+    "survey": "weekend",
+    "visits": 11,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-059",
+    "site": "hall_north",
+    "rack_type": "cargo_bay",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 9,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-060",
+    "site": "hall_north",
+    "rack_type": "cargo_bay",
+    "bike_size": "wide_cargo",
+    "survey": "weekend",
+    "visits": 9,
+    "available_width_cm": 120
+  },
+  {
+    "id": "rack-count-061",
+    "site": "market_west",
+    "rack_type": "compact_post",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 5,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-062",
+    "site": "market_west",
+    "rack_type": "compact_post",
+    "bike_size": "folding",
+    "survey": "weekend",
+    "visits": 5,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-063",
+    "site": "market_west",
+    "rack_type": "compact_post",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 5,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-064",
+    "site": "market_west",
+    "rack_type": "compact_post",
+    "bike_size": "compact",
+    "survey": "weekend",
+    "visits": 7,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-065",
+    "site": "market_west",
+    "rack_type": "compact_post",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 5,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-066",
+    "site": "market_west",
+    "rack_type": "compact_post",
+    "bike_size": "standard",
+    "survey": "weekend",
+    "visits": 5,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-067",
+    "site": "market_west",
+    "rack_type": "compact_post",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-068",
+    "site": "market_west",
+    "rack_type": "compact_post",
+    "bike_size": "longtail",
+    "survey": "weekend",
+    "visits": 1,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-069",
+    "site": "market_west",
+    "rack_type": "compact_post",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-070",
+    "site": "market_west",
+    "rack_type": "compact_post",
+    "bike_size": "wide_cargo",
+    "survey": "weekend",
+    "visits": 2,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-071",
+    "site": "market_west",
+    "rack_type": "angled_rail",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-072",
+    "site": "market_west",
+    "rack_type": "angled_rail",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 4,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-073",
+    "site": "market_west",
+    "rack_type": "angled_rail",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 9,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-074",
+    "site": "market_west",
+    "rack_type": "angled_rail",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 8,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-075",
+    "site": "market_west",
+    "rack_type": "angled_rail",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 8,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-076",
+    "site": "market_west",
+    "rack_type": "standard_loop",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 0,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-077",
+    "site": "market_west",
+    "rack_type": "standard_loop",
+    "bike_size": "folding",
+    "survey": "weekend",
+    "visits": 2,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-078",
+    "site": "market_west",
+    "rack_type": "standard_loop",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-079",
+    "site": "market_west",
+    "rack_type": "standard_loop",
+    "bike_size": "compact",
+    "survey": "weekend",
+    "visits": 1,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-080",
+    "site": "market_west",
+    "rack_type": "standard_loop",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 19,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-081",
+    "site": "market_west",
+    "rack_type": "standard_loop",
+    "bike_size": "standard",
+    "survey": "weekend",
+    "visits": 19,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-082",
+    "site": "market_west",
+    "rack_type": "standard_loop",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 11,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-083",
+    "site": "market_west",
+    "rack_type": "standard_loop",
+    "bike_size": "longtail",
+    "survey": "weekend",
+    "visits": 10,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-084",
+    "site": "market_west",
+    "rack_type": "standard_loop",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 6,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-085",
+    "site": "market_west",
+    "rack_type": "standard_loop",
+    "bike_size": "wide_cargo",
+    "survey": "weekend",
+    "visits": 4,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-086",
+    "site": "market_west",
+    "rack_type": "cargo_bay",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-087",
+    "site": "market_west",
+    "rack_type": "cargo_bay",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-088",
+    "site": "market_west",
+    "rack_type": "cargo_bay",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 6,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-089",
+    "site": "market_west",
+    "rack_type": "cargo_bay",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 41,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-090",
+    "site": "market_west",
+    "rack_type": "cargo_bay",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 45,
+    "available_width_cm": 230
+  },
+  {
+    "id": "rack-count-091",
+    "site": "plaza_edge",
+    "rack_type": "compact_post",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 9,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-092",
+    "site": "plaza_edge",
+    "rack_type": "compact_post",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 10,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-093",
+    "site": "plaza_edge",
+    "rack_type": "compact_post",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 5,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-094",
+    "site": "plaza_edge",
+    "rack_type": "compact_post",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-095",
+    "site": "plaza_edge",
+    "rack_type": "compact_post",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-096",
+    "site": "plaza_edge",
+    "rack_type": "angled_rail",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 3,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-097",
+    "site": "plaza_edge",
+    "rack_type": "angled_rail",
+    "bike_size": "folding",
+    "survey": "weekend",
+    "visits": 5,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-098",
+    "site": "plaza_edge",
+    "rack_type": "angled_rail",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 10,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-099",
+    "site": "plaza_edge",
+    "rack_type": "angled_rail",
+    "bike_size": "compact",
+    "survey": "weekend",
+    "visits": 10,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-100",
+    "site": "plaza_edge",
+    "rack_type": "angled_rail",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 10,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-101",
+    "site": "plaza_edge",
+    "rack_type": "angled_rail",
+    "bike_size": "standard",
+    "survey": "weekend",
+    "visits": 10,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-102",
+    "site": "plaza_edge",
+    "rack_type": "angled_rail",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 7,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-103",
+    "site": "plaza_edge",
+    "rack_type": "angled_rail",
+    "bike_size": "longtail",
+    "survey": "weekend",
+    "visits": 8,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-104",
+    "site": "plaza_edge",
+    "rack_type": "angled_rail",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 5,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-105",
+    "site": "plaza_edge",
+    "rack_type": "angled_rail",
+    "bike_size": "wide_cargo",
+    "survey": "weekend",
+    "visits": 5,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-106",
+    "site": "plaza_edge",
+    "rack_type": "standard_loop",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-107",
+    "site": "plaza_edge",
+    "rack_type": "standard_loop",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 4,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-108",
+    "site": "plaza_edge",
+    "rack_type": "standard_loop",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 21,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-109",
+    "site": "plaza_edge",
+    "rack_type": "standard_loop",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 10,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-110",
+    "site": "plaza_edge",
+    "rack_type": "standard_loop",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 5,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-111",
+    "site": "plaza_edge",
+    "rack_type": "cargo_bay",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 0,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-112",
+    "site": "plaza_edge",
+    "rack_type": "cargo_bay",
+    "bike_size": "folding",
+    "survey": "weekend",
+    "visits": 0,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-113",
+    "site": "plaza_edge",
+    "rack_type": "cargo_bay",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 0,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-114",
+    "site": "plaza_edge",
+    "rack_type": "cargo_bay",
+    "bike_size": "compact",
+    "survey": "weekend",
+    "visits": 1,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-115",
+    "site": "plaza_edge",
+    "rack_type": "cargo_bay",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 5,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-116",
+    "site": "plaza_edge",
+    "rack_type": "cargo_bay",
+    "bike_size": "standard",
+    "survey": "weekend",
+    "visits": 6,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-117",
+    "site": "plaza_edge",
+    "rack_type": "cargo_bay",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 37,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-118",
+    "site": "plaza_edge",
+    "rack_type": "cargo_bay",
+    "bike_size": "longtail",
+    "survey": "weekend",
+    "visits": 38,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-119",
+    "site": "plaza_edge",
+    "rack_type": "cargo_bay",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 33,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-120",
+    "site": "plaza_edge",
+    "rack_type": "cargo_bay",
+    "bike_size": "wide_cargo",
+    "survey": "weekend",
+    "visits": 34,
+    "available_width_cm": 180
+  },
+  {
+    "id": "rack-count-121",
+    "site": "clinic_back",
+    "rack_type": "compact_post",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 34,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-122",
+    "site": "clinic_back",
+    "rack_type": "compact_post",
+    "bike_size": "folding",
+    "survey": "weekend",
+    "visits": 36,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-123",
+    "site": "clinic_back",
+    "rack_type": "compact_post",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 24,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-124",
+    "site": "clinic_back",
+    "rack_type": "compact_post",
+    "bike_size": "compact",
+    "survey": "weekend",
+    "visits": 26,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-125",
+    "site": "clinic_back",
+    "rack_type": "compact_post",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 3,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-126",
+    "site": "clinic_back",
+    "rack_type": "compact_post",
+    "bike_size": "standard",
+    "survey": "weekend",
+    "visits": 2,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-127",
+    "site": "clinic_back",
+    "rack_type": "compact_post",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-128",
+    "site": "clinic_back",
+    "rack_type": "compact_post",
+    "bike_size": "longtail",
+    "survey": "weekend",
+    "visits": 0,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-129",
+    "site": "clinic_back",
+    "rack_type": "compact_post",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 0,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-130",
+    "site": "clinic_back",
+    "rack_type": "compact_post",
+    "bike_size": "wide_cargo",
+    "survey": "weekend",
+    "visits": 1,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-131",
+    "site": "clinic_back",
+    "rack_type": "angled_rail",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 17,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-132",
+    "site": "clinic_back",
+    "rack_type": "angled_rail",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 20,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-133",
+    "site": "clinic_back",
+    "rack_type": "angled_rail",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 8,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-134",
+    "site": "clinic_back",
+    "rack_type": "angled_rail",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-135",
+    "site": "clinic_back",
+    "rack_type": "angled_rail",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-136",
+    "site": "clinic_back",
+    "rack_type": "standard_loop",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 6,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-137",
+    "site": "clinic_back",
+    "rack_type": "standard_loop",
+    "bike_size": "folding",
+    "survey": "weekend",
+    "visits": 7,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-138",
+    "site": "clinic_back",
+    "rack_type": "standard_loop",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 7,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-139",
+    "site": "clinic_back",
+    "rack_type": "standard_loop",
+    "bike_size": "compact",
+    "survey": "weekend",
+    "visits": 8,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-140",
+    "site": "clinic_back",
+    "rack_type": "standard_loop",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 17,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-141",
+    "site": "clinic_back",
+    "rack_type": "standard_loop",
+    "bike_size": "standard",
+    "survey": "weekend",
+    "visits": 16,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-142",
+    "site": "clinic_back",
+    "rack_type": "standard_loop",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-143",
+    "site": "clinic_back",
+    "rack_type": "standard_loop",
+    "bike_size": "longtail",
+    "survey": "weekend",
+    "visits": 1,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-144",
+    "site": "clinic_back",
+    "rack_type": "standard_loop",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 0,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-145",
+    "site": "clinic_back",
+    "rack_type": "standard_loop",
+    "bike_size": "wide_cargo",
+    "survey": "weekend",
+    "visits": 0,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-146",
+    "site": "clinic_back",
+    "rack_type": "cargo_bay",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-147",
+    "site": "clinic_back",
+    "rack_type": "cargo_bay",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 3,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-148",
+    "site": "clinic_back",
+    "rack_type": "cargo_bay",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 6,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-149",
+    "site": "clinic_back",
+    "rack_type": "cargo_bay",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 9,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-150",
+    "site": "clinic_back",
+    "rack_type": "cargo_bay",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 6,
+    "available_width_cm": 102
+  },
+  {
+    "id": "rack-count-151",
+    "site": "studio_row",
+    "rack_type": "compact_post",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 10,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-152",
+    "site": "studio_row",
+    "rack_type": "compact_post",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 13,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-153",
+    "site": "studio_row",
+    "rack_type": "compact_post",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 9,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-154",
+    "site": "studio_row",
+    "rack_type": "compact_post",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-155",
+    "site": "studio_row",
+    "rack_type": "compact_post",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-156",
+    "site": "studio_row",
+    "rack_type": "angled_rail",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 4,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-157",
+    "site": "studio_row",
+    "rack_type": "angled_rail",
+    "bike_size": "folding",
+    "survey": "weekend",
+    "visits": 4,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-158",
+    "site": "studio_row",
+    "rack_type": "angled_rail",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 10,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-159",
+    "site": "studio_row",
+    "rack_type": "angled_rail",
+    "bike_size": "compact",
+    "survey": "weekend",
+    "visits": 10,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-160",
+    "site": "studio_row",
+    "rack_type": "angled_rail",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 26,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-161",
+    "site": "studio_row",
+    "rack_type": "angled_rail",
+    "bike_size": "standard",
+    "survey": "weekend",
+    "visits": 25,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-162",
+    "site": "studio_row",
+    "rack_type": "angled_rail",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 3,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-163",
+    "site": "studio_row",
+    "rack_type": "angled_rail",
+    "bike_size": "longtail",
+    "survey": "weekend",
+    "visits": 2,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-164",
+    "site": "studio_row",
+    "rack_type": "angled_rail",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-165",
+    "site": "studio_row",
+    "rack_type": "angled_rail",
+    "bike_size": "wide_cargo",
+    "survey": "weekend",
+    "visits": 1,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-166",
+    "site": "studio_row",
+    "rack_type": "standard_loop",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 3,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-167",
+    "site": "studio_row",
+    "rack_type": "standard_loop",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 3,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-168",
+    "site": "studio_row",
+    "rack_type": "standard_loop",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 56,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-169",
+    "site": "studio_row",
+    "rack_type": "standard_loop",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 4,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-170",
+    "site": "studio_row",
+    "rack_type": "standard_loop",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 2,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-171",
+    "site": "studio_row",
+    "rack_type": "cargo_bay",
+    "bike_size": "folding",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-172",
+    "site": "studio_row",
+    "rack_type": "cargo_bay",
+    "bike_size": "folding",
+    "survey": "weekend",
+    "visits": 2,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-173",
+    "site": "studio_row",
+    "rack_type": "cargo_bay",
+    "bike_size": "compact",
+    "survey": "weekday",
+    "visits": 1,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-174",
+    "site": "studio_row",
+    "rack_type": "cargo_bay",
+    "bike_size": "compact",
+    "survey": "weekend",
+    "visits": 2,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-175",
+    "site": "studio_row",
+    "rack_type": "cargo_bay",
+    "bike_size": "standard",
+    "survey": "weekday",
+    "visits": 16,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-176",
+    "site": "studio_row",
+    "rack_type": "cargo_bay",
+    "bike_size": "standard",
+    "survey": "weekend",
+    "visits": 14,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-177",
+    "site": "studio_row",
+    "rack_type": "cargo_bay",
+    "bike_size": "longtail",
+    "survey": "weekday",
+    "visits": 10,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-178",
+    "site": "studio_row",
+    "rack_type": "cargo_bay",
+    "bike_size": "longtail",
+    "survey": "weekend",
+    "visits": 12,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-179",
+    "site": "studio_row",
+    "rack_type": "cargo_bay",
+    "bike_size": "wide_cargo",
+    "survey": "weekday",
+    "visits": 8,
+    "available_width_cm": 149
+  },
+  {
+    "id": "rack-count-180",
+    "site": "studio_row",
+    "rack_type": "cargo_bay",
+    "bike_size": "wide_cargo",
+    "survey": "weekend",
+    "visits": 9,
+    "available_width_cm": 149
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "case_id": "drill-coverage-gap",
+  "clue_set_path": "/workspace/pair-ledger/state/clues/drill-coverage-gap.json",
+  "clue_set_sha256": "879efdbbd54fb17678c233e272d993550046644e338f09c0f9abdafe904ae2da",
+  "title": "演练：两队并发确认合起来配不齐全场",
+  "n_clues": 0,
+  "n_team_envelopes": 2,
+  "field_sites": [
+    "library_lane",
+    "hall_north",
+    "market_west",
+    "plaza_edge",
+    "clinic_back",
+    "studio_row"
+  ],
+  "drill": true,
+  "ts": "2026-12-02T20:45:45Z"
+}

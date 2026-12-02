@@ -1,0 +1,157 @@
+{
+  "decision": "conflict_choice_hold",
+  "field_sites": [
+    "library_lane",
+    "hall_north",
+    "market_west",
+    "plaza_edge",
+    "clinic_back",
+    "studio_row"
+  ],
+  "sites_covered": [
+    "clinic_back",
+    "hall_north",
+    "library_lane",
+    "market_west",
+    "plaza_edge",
+    "studio_row"
+  ],
+  "missing_sites": [],
+  "coverage_union": 6,
+  "field_size": 6,
+  "conflicts": [
+    {
+      "site": "market_west",
+      "choices": [
+        {
+          "team_id": "team_weekday",
+          "rack_type": "cargo_bay",
+          "basis_association_lift": 0.83477116
+        },
+        {
+          "team_id": "team_weekend",
+          "rack_type": "standard_loop",
+          "basis_association_lift": 0.11989365
+        }
+      ]
+    }
+  ],
+  "submissions": [
+    {
+      "team_id": "team_weekday",
+      "label": "一队·工作日全量巡查班",
+      "survey": "weekday",
+      "rows_sha256": "222ee702e361c9d780066292b5f81e0787ed3c09593cd170cbc89d339f66cbe2",
+      "confirmed_pairs": [
+        {
+          "site": "market_west",
+          "rack_type": "cargo_bay",
+          "target_size": "longtail",
+          "basis_association_lift": 0.83477116,
+          "clearance_margin_cm": 65
+        },
+        {
+          "site": "library_lane",
+          "rack_type": "compact_post",
+          "target_size": "compact",
+          "basis_association_lift": 0.73964093,
+          "clearance_margin_cm": 25
+        },
+        {
+          "site": "hall_north",
+          "rack_type": "standard_loop",
+          "target_size": "standard",
+          "basis_association_lift": 0.37856958,
+          "clearance_margin_cm": 15
+        },
+        {
+          "site": "clinic_back",
+          "rack_type": "compact_post",
+          "target_size": "folding",
+          "basis_association_lift": 0.63026284,
+          "clearance_margin_cm": 32
+        },
+        {
+          "site": "plaza_edge",
+          "rack_type": "cargo_bay",
+          "target_size": "longtail",
+          "basis_association_lift": 0.57599612,
+          "clearance_margin_cm": 15
+        },
+        {
+          "site": "studio_row",
+          "rack_type": "standard_loop",
+          "target_size": "standard",
+          "basis_association_lift": 0.35835038,
+          "clearance_margin_cm": 44
+        }
+      ],
+      "sites_covered": [
+        "clinic_back",
+        "hall_north",
+        "library_lane",
+        "market_west",
+        "plaza_edge",
+        "studio_row"
+      ]
+    },
+    {
+      "team_id": "team_weekend",
+      "label": "二队·周末轮换抽查班",
+      "survey": "weekend",
+      "rows_sha256": "5dd71d39c6d49fc5f21ce8080d6e7bb8f6632f7c47778a90533cd0c3d681d452",
+      "confirmed_pairs": [
+        {
+          "site": "plaza_edge",
+          "rack_type": "cargo_bay",
+          "target_size": "longtail",
+          "basis_association_lift": 0.9264952,
+          "clearance_margin_cm": 15
+        },
+        {
+          "site": "clinic_back",
+          "rack_type": "compact_post",
+          "target_size": "folding",
+          "basis_association_lift": 0.815055,
+          "clearance_margin_cm": 32
+        },
+        {
+          "site": "hall_north",
+          "rack_type": "standard_loop",
+          "target_size": "standard",
+          "basis_association_lift": 0.1997599,
+          "clearance_margin_cm": 15
+        },
+        {
+          "site": "library_lane",
+          "rack_type": "compact_post",
+          "target_size": "folding",
+          "basis_association_lift": 0.80427117,
+          "clearance_margin_cm": 25
+        },
+        {
+          "site": "studio_row",
+          "rack_type": "standard_loop",
+          "target_size": "standard",
+          "basis_association_lift": 0.17080636,
+          "clearance_margin_cm": 44
+        },
+        {
+          "site": "market_west",
+          "rack_type": "standard_loop",
+          "target_size": "standard",
+          "basis_association_lift": 0.11989365,
+          "clearance_margin_cm": 125
+        }
+      ],
+      "sites_covered": [
+        "clinic_back",
+        "hall_north",
+        "library_lane",
+        "market_west",
+        "plaza_edge",
+        "studio_row"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "cells": [],
+  "summary": {
+    "stable_positive": 0,
+    "stable_negative": 0,
+    "mixed_or_zero": 0
+  },
+  "stable_cells": [],
+  "unstable_cells": [],
+  "skipped": "no_ca_partitions"
+}

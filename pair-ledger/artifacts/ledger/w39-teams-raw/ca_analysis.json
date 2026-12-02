@@ -1,0 +1,1597 @@
+{
+  "case_id": "w39-teams-raw",
+  "dimensions": 2,
+  "cases": [
+    {
+      "partition_id": "full",
+      "label": "全场合并观测（工作日+周末）",
+      "filter": "all",
+      "row_count": 180,
+      "rows_sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+      "dimensions": 2,
+      "metrics": {
+        "retained_inertia_share": 0.98957901,
+        "total_inertia": 0.64963435
+      },
+      "inertia_by_axis": [
+        0.45829307,
+        0.18457146,
+        0.00676983
+      ],
+      "rack_principal_coordinates": {
+        "compact_post": [
+          -0.88797727,
+          -0.43347102
+        ],
+        "angled_rail": [
+          -0.25315648,
+          0.1950434
+        ],
+        "standard_loop": [
+          0.03506025,
+          0.64313284
+        ],
+        "cargo_bay": [
+          0.93899311,
+          -0.32907575
+        ]
+      },
+      "size_principal_coordinates": {
+        "folding": [
+          -0.82521861,
+          -0.38580347
+        ],
+        "compact": [
+          -0.67427224,
+          -0.16100669
+        ],
+        "standard": [
+          0.04896964,
+          0.60124594
+        ],
+        "longtail": [
+          0.87251898,
+          -0.23800327
+        ],
+        "wide_cargo": [
+          0.96246382,
+          -0.43713979
+        ]
+      },
+      "lift": [
+        [
+          1.47169221,
+          1.04688486,
+          -0.67087132,
+          -0.90433387,
+          -0.82139077
+        ],
+        [
+          0.13344124,
+          0.17905047,
+          0.25464898,
+          -0.43433316,
+          -0.55837488
+        ],
+        [
+          -0.6202811,
+          -0.27594549,
+          0.90259428,
+          -0.31110063,
+          -0.60454747
+        ],
+        [
+          -0.84910076,
+          -0.81191957,
+          -0.39261519,
+          1.39252783,
+          1.66981868
+        ]
+      ],
+      "rack_order": [
+        "compact_post",
+        "angled_rail",
+        "standard_loop",
+        "cargo_bay"
+      ],
+      "size_order": [
+        "folding",
+        "compact",
+        "standard",
+        "longtail",
+        "wide_cargo"
+      ],
+      "records": [
+        {
+          "id": "clinic_back:compact_post",
+          "site": "clinic_back",
+          "rack_type": "compact_post",
+          "target_size": "folding",
+          "association_lift": 0.70679235,
+          "available_width_cm": 102,
+          "required_width_cm": 70,
+          "size_share": 0.384906,
+          "site_visits": 265,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "clinic_back:angled_rail",
+          "site": "clinic_back",
+          "rack_type": "angled_rail",
+          "target_size": "folding",
+          "association_lift": 0.11887984,
+          "available_width_cm": 102,
+          "required_width_cm": 90,
+          "size_share": 0.384906,
+          "site_visits": 265,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "clinic_back:standard_loop",
+          "site": "clinic_back",
+          "rack_type": "standard_loop",
+          "target_size": "folding",
+          "association_lift": -0.1902389,
+          "available_width_cm": 102,
+          "required_width_cm": 105,
+          "size_share": 0.384906,
+          "site_visits": 265,
+          "fits_clearance": false,
+          "review": true
+        },
+        {
+          "id": "clinic_back:cargo_bay",
+          "site": "clinic_back",
+          "rack_type": "cargo_bay",
+          "target_size": "folding",
+          "association_lift": -0.5432054,
+          "available_width_cm": 102,
+          "required_width_cm": 165,
+          "size_share": 0.384906,
+          "site_visits": 265,
+          "fits_clearance": false,
+          "review": true
+        },
+        {
+          "id": "hall_north:compact_post",
+          "site": "hall_north",
+          "rack_type": "compact_post",
+          "target_size": "standard",
+          "association_lift": -0.23882787,
+          "available_width_cm": 120,
+          "required_width_cm": 70,
+          "size_share": 0.577778,
+          "site_visits": 270,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "hall_north:angled_rail",
+          "site": "hall_north",
+          "rack_type": "angled_rail",
+          "target_size": "standard",
+          "association_lift": 0.09896825,
+          "available_width_cm": 120,
+          "required_width_cm": 90,
+          "size_share": 0.577778,
+          "site_visits": 270,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "hall_north:standard_loop",
+          "site": "hall_north",
+          "rack_type": "standard_loop",
+          "target_size": "standard",
+          "association_lift": 0.33765564,
+          "available_width_cm": 120,
+          "required_width_cm": 105,
+          "size_share": 0.577778,
+          "site_visits": 270,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "hall_north:cargo_bay",
+          "site": "hall_north",
+          "rack_type": "cargo_bay",
+          "target_size": "standard",
+          "association_lift": -0.16031723,
+          "available_width_cm": 120,
+          "required_width_cm": 165,
+          "size_share": 0.577778,
+          "site_visits": 270,
+          "fits_clearance": false,
+          "review": true
+        },
+        {
+          "id": "library_lane:compact_post",
+          "site": "library_lane",
+          "rack_type": "compact_post",
+          "target_size": "compact",
+          "association_lift": 0.7720552,
+          "available_width_cm": 95,
+          "required_width_cm": 70,
+          "size_share": 0.385827,
+          "site_visits": 254,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "library_lane:angled_rail",
+          "site": "library_lane",
+          "rack_type": "angled_rail",
+          "target_size": "compact",
+          "association_lift": 0.13429407,
+          "available_width_cm": 95,
+          "required_width_cm": 90,
+          "size_share": 0.385827,
+          "site_visits": 254,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "library_lane:standard_loop",
+          "site": "library_lane",
+          "rack_type": "standard_loop",
+          "target_size": "compact",
+          "association_lift": -0.19908676,
+          "available_width_cm": 95,
+          "required_width_cm": 105,
+          "size_share": 0.385827,
+          "site_visits": 254,
+          "fits_clearance": false,
+          "review": true
+        },
+        {
+          "id": "library_lane:cargo_bay",
+          "site": "library_lane",
+          "rack_type": "cargo_bay",
+          "target_size": "compact",
+          "association_lift": -0.60432952,
+          "available_width_cm": 95,
+          "required_width_cm": 165,
+          "size_share": 0.385827,
+          "site_visits": 254,
+          "fits_clearance": false,
+          "review": true
+        },
+        {
+          "id": "market_west:compact_post",
+          "site": "market_west",
+          "rack_type": "compact_post",
+          "target_size": "longtail",
+          "association_lift": -0.48763473,
+          "available_width_cm": 230,
+          "required_width_cm": 70,
+          "size_share": 0.302521,
+          "site_visits": 238,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "market_west:angled_rail",
+          "site": "market_west",
+          "rack_type": "angled_rail",
+          "target_size": "longtail",
+          "association_lift": -0.19406187,
+          "available_width_cm": 230,
+          "required_width_cm": 90,
+          "size_share": 0.302521,
+          "site_visits": 238,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "market_west:standard_loop",
+          "site": "market_west",
+          "rack_type": "standard_loop",
+          "target_size": "longtail",
+          "association_lift": -0.08888778,
+          "available_width_cm": 230,
+          "required_width_cm": 105,
+          "size_share": 0.302521,
+          "site_visits": 238,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "market_west:cargo_bay",
+          "site": "market_west",
+          "rack_type": "cargo_bay",
+          "target_size": "longtail",
+          "association_lift": 0.65167797,
+          "available_width_cm": 230,
+          "required_width_cm": 165,
+          "size_share": 0.302521,
+          "site_visits": 238,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "plaza_edge:compact_post",
+          "site": "plaza_edge",
+          "rack_type": "compact_post",
+          "target_size": "longtail",
+          "association_lift": -0.45135491,
+          "available_width_cm": 180,
+          "required_width_cm": 70,
+          "size_share": 0.342373,
+          "site_visits": 295,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "plaza_edge:angled_rail",
+          "site": "plaza_edge",
+          "rack_type": "angled_rail",
+          "target_size": "longtail",
+          "association_lift": -0.22676482,
+          "available_width_cm": 180,
+          "required_width_cm": 90,
+          "size_share": 0.342373,
+          "site_visits": 295,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "plaza_edge:standard_loop",
+          "site": "plaza_edge",
+          "rack_type": "standard_loop",
+          "target_size": "longtail",
+          "association_lift": -0.17489547,
+          "available_width_cm": 180,
+          "required_width_cm": 105,
+          "size_share": 0.342373,
+          "site_visits": 295,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "plaza_edge:cargo_bay",
+          "site": "plaza_edge",
+          "rack_type": "cargo_bay",
+          "target_size": "longtail",
+          "association_lift": 0.71969863,
+          "available_width_cm": 180,
+          "required_width_cm": 165,
+          "size_share": 0.342373,
+          "site_visits": 295,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "studio_row:compact_post",
+          "site": "studio_row",
+          "rack_type": "compact_post",
+          "target_size": "standard",
+          "association_lift": -0.26405949,
+          "available_width_cm": 149,
+          "required_width_cm": 70,
+          "size_share": 0.55303,
+          "site_visits": 264,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "studio_row:angled_rail",
+          "site": "studio_row",
+          "rack_type": "angled_rail",
+          "target_size": "standard",
+          "association_lift": 0.07858738,
+          "available_width_cm": 149,
+          "required_width_cm": 90,
+          "size_share": 0.55303,
+          "site_visits": 264,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "studio_row:standard_loop",
+          "site": "studio_row",
+          "rack_type": "standard_loop",
+          "target_size": "standard",
+          "association_lift": 0.31274159,
+          "available_width_cm": 149,
+          "required_width_cm": 105,
+          "size_share": 0.55303,
+          "site_visits": 264,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "studio_row:cargo_bay",
+          "site": "studio_row",
+          "rack_type": "cargo_bay",
+          "target_size": "standard",
+          "association_lift": -0.1010442,
+          "available_width_cm": 149,
+          "required_width_cm": 165,
+          "size_share": 0.55303,
+          "site_visits": 264,
+          "fits_clearance": false,
+          "review": true
+        }
+      ],
+      "plan_capacity_6": {
+        "items": [
+          {
+            "id": "library_lane:compact_post",
+            "site": "library_lane",
+            "rack_type": "compact_post",
+            "target_size": "compact",
+            "association_lift": 0.7720552,
+            "side_clearance_margin_cm": 25
+          },
+          {
+            "id": "plaza_edge:cargo_bay",
+            "site": "plaza_edge",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "association_lift": 0.71969863,
+            "side_clearance_margin_cm": 15
+          },
+          {
+            "id": "hall_north:standard_loop",
+            "site": "hall_north",
+            "rack_type": "standard_loop",
+            "target_size": "standard",
+            "association_lift": 0.33765564,
+            "side_clearance_margin_cm": 15
+          },
+          {
+            "id": "clinic_back:compact_post",
+            "site": "clinic_back",
+            "rack_type": "compact_post",
+            "target_size": "folding",
+            "association_lift": 0.70679235,
+            "side_clearance_margin_cm": 32
+          },
+          {
+            "id": "market_west:cargo_bay",
+            "site": "market_west",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "association_lift": 0.65167797,
+            "side_clearance_margin_cm": 65
+          },
+          {
+            "id": "studio_row:standard_loop",
+            "site": "studio_row",
+            "rack_type": "standard_loop",
+            "target_size": "standard",
+            "association_lift": 0.31274159,
+            "side_clearance_margin_cm": 44
+          }
+        ],
+        "capacity_unit": "one_rack_trial_at_one_site",
+        "rack_type_slots": {
+          "compact_post": 2,
+          "cargo_bay": 2,
+          "standard_loop": 2
+        },
+        "unused_slots": 0,
+        "deferred_sites": [],
+        "no_supported_rack_sites": []
+      },
+      "plan_capacity_5": {
+        "items": [
+          {
+            "id": "library_lane:compact_post",
+            "site": "library_lane",
+            "rack_type": "compact_post",
+            "target_size": "compact",
+            "association_lift": 0.7720552,
+            "side_clearance_margin_cm": 25
+          },
+          {
+            "id": "plaza_edge:cargo_bay",
+            "site": "plaza_edge",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "association_lift": 0.71969863,
+            "side_clearance_margin_cm": 15
+          },
+          {
+            "id": "hall_north:standard_loop",
+            "site": "hall_north",
+            "rack_type": "standard_loop",
+            "target_size": "standard",
+            "association_lift": 0.33765564,
+            "side_clearance_margin_cm": 15
+          },
+          {
+            "id": "clinic_back:compact_post",
+            "site": "clinic_back",
+            "rack_type": "compact_post",
+            "target_size": "folding",
+            "association_lift": 0.70679235,
+            "side_clearance_margin_cm": 32
+          },
+          {
+            "id": "market_west:cargo_bay",
+            "site": "market_west",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "association_lift": 0.65167797,
+            "side_clearance_margin_cm": 65
+          }
+        ],
+        "capacity_unit": "one_rack_trial_at_one_site",
+        "rack_type_slots": {
+          "compact_post": 2,
+          "cargo_bay": 2,
+          "standard_loop": 1
+        },
+        "unused_slots": 0,
+        "deferred_sites": [
+          "studio_row"
+        ],
+        "no_supported_rack_sites": []
+      }
+    },
+    {
+      "partition_id": "team_weekday",
+      "label": "一队·工作日全量巡查",
+      "filter": "survey:weekday",
+      "row_count": 120,
+      "rows_sha256": "222ee702e361c9d780066292b5f81e0787ed3c09593cd170cbc89d339f66cbe2",
+      "dimensions": 2,
+      "metrics": {
+        "retained_inertia_share": 0.98781829,
+        "total_inertia": 0.65370265
+      },
+      "inertia_by_axis": [
+        0.4394799,
+        0.20625953,
+        0.00796322
+      ],
+      "rack_principal_coordinates": {
+        "compact_post": [
+          -0.84841135,
+          -0.4436877
+        ],
+        "angled_rail": [
+          -0.33630486,
+          0.03625158
+        ],
+        "standard_loop": [
+          0.03033687,
+          0.69993786
+        ],
+        "cargo_bay": [
+          0.94995619,
+          -0.33663973
+        ]
+      },
+      "size_principal_coordinates": {
+        "folding": [
+          -0.80628818,
+          -0.43424023
+        ],
+        "compact": [
+          -0.669256,
+          -0.22726953
+        ],
+        "standard": [
+          -0.00306219,
+          0.61957027
+        ],
+        "longtail": [
+          0.85936474,
+          -0.23970776
+        ],
+        "wide_cargo": [
+          0.96509548,
+          -0.42398155
+        ]
+      },
+      "lift": [
+        [
+          1.45610446,
+          1.07853365,
+          -0.60136749,
+          -0.86562052,
+          -0.82090766
+        ],
+        [
+          0.37436712,
+          0.32137161,
+          0.05100848,
+          -0.45508833,
+          -0.5234344
+        ],
+        [
+          -0.70613803,
+          -0.38088877,
+          0.95472722,
+          -0.33010613,
+          -0.60926623
+        ],
+        [
+          -0.83350284,
+          -0.79055601,
+          -0.46363775,
+          1.40911607,
+          1.69721496
+        ]
+      ],
+      "rack_order": [
+        "compact_post",
+        "angled_rail",
+        "standard_loop",
+        "cargo_bay"
+      ],
+      "size_order": [
+        "folding",
+        "compact",
+        "standard",
+        "longtail",
+        "wide_cargo"
+      ],
+      "records": [
+        {
+          "id": "clinic_back:compact_post",
+          "site": "clinic_back",
+          "rack_type": "compact_post",
+          "target_size": "folding",
+          "association_lift": 0.63026284,
+          "available_width_cm": 102,
+          "required_width_cm": 70,
+          "size_share": 0.35119,
+          "site_visits": 168,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "clinic_back:angled_rail",
+          "site": "clinic_back",
+          "rack_type": "angled_rail",
+          "target_size": "folding",
+          "association_lift": 0.18495472,
+          "available_width_cm": 102,
+          "required_width_cm": 90,
+          "size_share": 0.35119,
+          "site_visits": 168,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "clinic_back:standard_loop",
+          "site": "clinic_back",
+          "rack_type": "standard_loop",
+          "target_size": "folding",
+          "association_lift": -0.23175548,
+          "available_width_cm": 102,
+          "required_width_cm": 105,
+          "size_share": 0.35119,
+          "site_visits": 168,
+          "fits_clearance": false,
+          "review": true
+        },
+        {
+          "id": "clinic_back:cargo_bay",
+          "site": "clinic_back",
+          "rack_type": "cargo_bay",
+          "target_size": "folding",
+          "association_lift": -0.4507985,
+          "available_width_cm": 102,
+          "required_width_cm": 165,
+          "size_share": 0.35119,
+          "site_visits": 168,
+          "fits_clearance": false,
+          "review": true
+        },
+        {
+          "id": "hall_north:compact_post",
+          "site": "hall_north",
+          "rack_type": "compact_post",
+          "target_size": "standard",
+          "association_lift": -0.15985372,
+          "available_width_cm": 120,
+          "required_width_cm": 70,
+          "size_share": 0.604278,
+          "site_visits": 187,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "hall_north:angled_rail",
+          "site": "hall_north",
+          "rack_type": "angled_rail",
+          "target_size": "standard",
+          "association_lift": 0.05225451,
+          "available_width_cm": 120,
+          "required_width_cm": 90,
+          "size_share": 0.604278,
+          "site_visits": 187,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "hall_north:standard_loop",
+          "site": "hall_north",
+          "rack_type": "standard_loop",
+          "target_size": "standard",
+          "association_lift": 0.37856958,
+          "available_width_cm": 120,
+          "required_width_cm": 105,
+          "size_share": 0.604278,
+          "site_visits": 187,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "hall_north:cargo_bay",
+          "site": "hall_north",
+          "rack_type": "cargo_bay",
+          "target_size": "standard",
+          "association_lift": -0.27527529,
+          "available_width_cm": 120,
+          "required_width_cm": 165,
+          "size_share": 0.604278,
+          "site_visits": 187,
+          "fits_clearance": false,
+          "review": true
+        },
+        {
+          "id": "library_lane:compact_post",
+          "site": "library_lane",
+          "rack_type": "compact_post",
+          "target_size": "compact",
+          "association_lift": 0.73964093,
+          "available_width_cm": 95,
+          "required_width_cm": 70,
+          "size_share": 0.395062,
+          "site_visits": 162,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "library_lane:angled_rail",
+          "site": "library_lane",
+          "rack_type": "angled_rail",
+          "target_size": "compact",
+          "association_lift": 0.22133276,
+          "available_width_cm": 95,
+          "required_width_cm": 90,
+          "size_share": 0.395062,
+          "site_visits": 162,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "library_lane:standard_loop",
+          "site": "library_lane",
+          "rack_type": "standard_loop",
+          "target_size": "compact",
+          "association_lift": -0.25817179,
+          "available_width_cm": 95,
+          "required_width_cm": 105,
+          "size_share": 0.395062,
+          "site_visits": 162,
+          "fits_clearance": false,
+          "review": true
+        },
+        {
+          "id": "library_lane:cargo_bay",
+          "site": "library_lane",
+          "rack_type": "cargo_bay",
+          "target_size": "compact",
+          "association_lift": -0.54584887,
+          "available_width_cm": 95,
+          "required_width_cm": 165,
+          "size_share": 0.395062,
+          "site_visits": 162,
+          "fits_clearance": false,
+          "review": true
+        },
+        {
+          "id": "market_west:compact_post",
+          "site": "market_west",
+          "rack_type": "compact_post",
+          "target_size": "longtail",
+          "association_lift": -0.54057564,
+          "available_width_cm": 230,
+          "required_width_cm": 70,
+          "size_share": 0.335165,
+          "site_visits": 182,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "market_west:angled_rail",
+          "site": "market_west",
+          "rack_type": "angled_rail",
+          "target_size": "longtail",
+          "association_lift": -0.27269223,
+          "available_width_cm": 230,
+          "required_width_cm": 90,
+          "size_share": 0.335165,
+          "site_visits": 182,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "market_west:standard_loop",
+          "site": "market_west",
+          "rack_type": "standard_loop",
+          "target_size": "longtail",
+          "association_lift": -0.16903781,
+          "available_width_cm": 230,
+          "required_width_cm": 105,
+          "size_share": 0.335165,
+          "site_visits": 182,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "market_west:cargo_bay",
+          "site": "market_west",
+          "rack_type": "cargo_bay",
+          "target_size": "longtail",
+          "association_lift": 0.83477116,
+          "available_width_cm": 230,
+          "required_width_cm": 165,
+          "size_share": 0.335165,
+          "site_visits": 182,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "plaza_edge:compact_post",
+          "site": "plaza_edge",
+          "rack_type": "compact_post",
+          "target_size": "longtail",
+          "association_lift": -0.3489599,
+          "available_width_cm": 180,
+          "required_width_cm": 70,
+          "size_share": 0.308989,
+          "site_visits": 178,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "plaza_edge:angled_rail",
+          "site": "plaza_edge",
+          "rack_type": "angled_rail",
+          "target_size": "longtail",
+          "association_lift": -0.18548071,
+          "available_width_cm": 180,
+          "required_width_cm": 90,
+          "size_share": 0.308989,
+          "site_visits": 178,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "plaza_edge:standard_loop",
+          "site": "plaza_edge",
+          "rack_type": "standard_loop",
+          "target_size": "longtail",
+          "association_lift": -0.13958988,
+          "available_width_cm": 180,
+          "required_width_cm": 105,
+          "size_share": 0.308989,
+          "site_visits": 178,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "plaza_edge:cargo_bay",
+          "site": "plaza_edge",
+          "rack_type": "cargo_bay",
+          "target_size": "longtail",
+          "association_lift": 0.57599612,
+          "available_width_cm": 180,
+          "required_width_cm": 165,
+          "size_share": 0.308989,
+          "site_visits": 178,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "studio_row:compact_post",
+          "site": "studio_row",
+          "rack_type": "compact_post",
+          "target_size": "standard",
+          "association_lift": -0.19297112,
+          "available_width_cm": 149,
+          "required_width_cm": 70,
+          "size_share": 0.584699,
+          "site_visits": 183,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "studio_row:angled_rail",
+          "site": "studio_row",
+          "rack_type": "angled_rail",
+          "target_size": "standard",
+          "association_lift": 0.03248993,
+          "available_width_cm": 149,
+          "required_width_cm": 90,
+          "size_share": 0.584699,
+          "site_visits": 183,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "studio_row:standard_loop",
+          "site": "studio_row",
+          "rack_type": "standard_loop",
+          "target_size": "standard",
+          "association_lift": 0.35835038,
+          "available_width_cm": 149,
+          "required_width_cm": 105,
+          "size_share": 0.584699,
+          "site_visits": 183,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "studio_row:cargo_bay",
+          "site": "studio_row",
+          "rack_type": "cargo_bay",
+          "target_size": "standard",
+          "association_lift": -0.21211758,
+          "available_width_cm": 149,
+          "required_width_cm": 165,
+          "size_share": 0.584699,
+          "site_visits": 183,
+          "fits_clearance": false,
+          "review": true
+        }
+      ],
+      "plan_capacity_6": {
+        "items": [
+          {
+            "id": "market_west:cargo_bay",
+            "site": "market_west",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "association_lift": 0.83477116,
+            "side_clearance_margin_cm": 65
+          },
+          {
+            "id": "library_lane:compact_post",
+            "site": "library_lane",
+            "rack_type": "compact_post",
+            "target_size": "compact",
+            "association_lift": 0.73964093,
+            "side_clearance_margin_cm": 25
+          },
+          {
+            "id": "hall_north:standard_loop",
+            "site": "hall_north",
+            "rack_type": "standard_loop",
+            "target_size": "standard",
+            "association_lift": 0.37856958,
+            "side_clearance_margin_cm": 15
+          },
+          {
+            "id": "clinic_back:compact_post",
+            "site": "clinic_back",
+            "rack_type": "compact_post",
+            "target_size": "folding",
+            "association_lift": 0.63026284,
+            "side_clearance_margin_cm": 32
+          },
+          {
+            "id": "plaza_edge:cargo_bay",
+            "site": "plaza_edge",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "association_lift": 0.57599612,
+            "side_clearance_margin_cm": 15
+          },
+          {
+            "id": "studio_row:standard_loop",
+            "site": "studio_row",
+            "rack_type": "standard_loop",
+            "target_size": "standard",
+            "association_lift": 0.35835038,
+            "side_clearance_margin_cm": 44
+          }
+        ],
+        "capacity_unit": "one_rack_trial_at_one_site",
+        "rack_type_slots": {
+          "cargo_bay": 2,
+          "compact_post": 2,
+          "standard_loop": 2
+        },
+        "unused_slots": 0,
+        "deferred_sites": [],
+        "no_supported_rack_sites": []
+      },
+      "plan_capacity_5": {
+        "items": [
+          {
+            "id": "market_west:cargo_bay",
+            "site": "market_west",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "association_lift": 0.83477116,
+            "side_clearance_margin_cm": 65
+          },
+          {
+            "id": "library_lane:compact_post",
+            "site": "library_lane",
+            "rack_type": "compact_post",
+            "target_size": "compact",
+            "association_lift": 0.73964093,
+            "side_clearance_margin_cm": 25
+          },
+          {
+            "id": "hall_north:standard_loop",
+            "site": "hall_north",
+            "rack_type": "standard_loop",
+            "target_size": "standard",
+            "association_lift": 0.37856958,
+            "side_clearance_margin_cm": 15
+          },
+          {
+            "id": "clinic_back:compact_post",
+            "site": "clinic_back",
+            "rack_type": "compact_post",
+            "target_size": "folding",
+            "association_lift": 0.63026284,
+            "side_clearance_margin_cm": 32
+          },
+          {
+            "id": "plaza_edge:cargo_bay",
+            "site": "plaza_edge",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "association_lift": 0.57599612,
+            "side_clearance_margin_cm": 15
+          }
+        ],
+        "capacity_unit": "one_rack_trial_at_one_site",
+        "rack_type_slots": {
+          "cargo_bay": 2,
+          "compact_post": 2,
+          "standard_loop": 1
+        },
+        "unused_slots": 0,
+        "deferred_sites": [
+          "studio_row"
+        ],
+        "no_supported_rack_sites": []
+      }
+    },
+    {
+      "partition_id": "team_weekend",
+      "label": "二队·周末轮换抽查",
+      "filter": "survey:weekend",
+      "row_count": 60,
+      "rows_sha256": "5dd71d39c6d49fc5f21ce8080d6e7bb8f6632f7c47778a90533cd0c3d681d452",
+      "dimensions": 2,
+      "metrics": {
+        "retained_inertia_share": 0.99404845,
+        "total_inertia": 0.67926342
+      },
+      "inertia_by_axis": [
+        0.50873316,
+        0.16648759,
+        0.00404267
+      ],
+      "rack_principal_coordinates": {
+        "compact_post": [
+          -0.95663932,
+          -0.36580517
+        ],
+        "angled_rail": [
+          -0.04645957,
+          0.48877673
+        ],
+        "standard_loop": [
+          0.00033029,
+          0.46268862
+        ],
+        "cargo_bay": [
+          0.91994411,
+          -0.33239339
+        ]
+      },
+      "size_principal_coordinates": {
+        "folding": [
+          -0.86778056,
+          -0.3017824
+        ],
+        "compact": [
+          -0.69579189,
+          -0.05669482
+        ],
+        "standard": [
+          0.19328492,
+          0.59600153
+        ],
+        "longtail": [
+          0.89098838,
+          -0.26361294
+        ],
+        "wide_cargo": [
+          0.9483467,
+          -0.48680747
+        ]
+      },
+      "lift": [
+        [
+          1.43444646,
+          0.98404475,
+          -0.79356547,
+          -0.95868652,
+          -0.83551934
+        ],
+        [
+          -0.30497939,
+          -0.02259253,
+          0.70135855,
+          -0.37381786,
+          -0.64491815
+        ],
+        [
+          -0.34261114,
+          -0.06461189,
+          0.67593163,
+          -0.29851403,
+          -0.55158122
+        ],
+        [
+          -0.87340643,
+          -0.85123466,
+          -0.23622642,
+          1.36392859,
+          1.61972973
+        ]
+      ],
+      "rack_order": [
+        "compact_post",
+        "angled_rail",
+        "standard_loop",
+        "cargo_bay"
+      ],
+      "size_order": [
+        "folding",
+        "compact",
+        "standard",
+        "longtail",
+        "wide_cargo"
+      ],
+      "records": [
+        {
+          "id": "clinic_back:compact_post",
+          "site": "clinic_back",
+          "rack_type": "compact_post",
+          "target_size": "folding",
+          "association_lift": 0.815055,
+          "available_width_cm": 102,
+          "required_width_cm": 70,
+          "size_share": 0.443299,
+          "site_visits": 97,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "clinic_back:angled_rail",
+          "site": "clinic_back",
+          "rack_type": "angled_rail",
+          "target_size": "folding",
+          "association_lift": -0.0234695,
+          "available_width_cm": 102,
+          "required_width_cm": 90,
+          "size_share": 0.443299,
+          "site_visits": 97,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "clinic_back:standard_loop",
+          "site": "clinic_back",
+          "rack_type": "standard_loop",
+          "target_size": "folding",
+          "association_lift": -0.05785989,
+          "available_width_cm": 102,
+          "required_width_cm": 105,
+          "size_share": 0.443299,
+          "site_visits": 97,
+          "fits_clearance": false,
+          "review": true
+        },
+        {
+          "id": "clinic_back:cargo_bay",
+          "site": "clinic_back",
+          "rack_type": "cargo_bay",
+          "target_size": "folding",
+          "association_lift": -0.69862755,
+          "available_width_cm": 102,
+          "required_width_cm": 165,
+          "size_share": 0.443299,
+          "site_visits": 97,
+          "fits_clearance": false,
+          "review": true
+        },
+        {
+          "id": "hall_north:compact_post",
+          "site": "hall_north",
+          "rack_type": "compact_post",
+          "target_size": "standard",
+          "association_lift": -0.39357503,
+          "available_width_cm": 120,
+          "required_width_cm": 70,
+          "size_share": 0.518072,
+          "site_visits": 83,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "hall_north:angled_rail",
+          "site": "hall_north",
+          "rack_type": "angled_rail",
+          "target_size": "standard",
+          "association_lift": 0.1994899,
+          "available_width_cm": 120,
+          "required_width_cm": 90,
+          "size_share": 0.518072,
+          "site_visits": 83,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "hall_north:standard_loop",
+          "site": "hall_north",
+          "rack_type": "standard_loop",
+          "target_size": "standard",
+          "association_lift": 0.1997599,
+          "available_width_cm": 120,
+          "required_width_cm": 105,
+          "size_share": 0.518072,
+          "site_visits": 83,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "hall_north:cargo_bay",
+          "site": "hall_north",
+          "rack_type": "cargo_bay",
+          "target_size": "standard",
+          "association_lift": 0.08321815,
+          "available_width_cm": 120,
+          "required_width_cm": 165,
+          "size_share": 0.518072,
+          "site_visits": 83,
+          "fits_clearance": false,
+          "review": true
+        },
+        {
+          "id": "library_lane:compact_post",
+          "site": "library_lane",
+          "rack_type": "compact_post",
+          "target_size": "folding",
+          "association_lift": 0.80427117,
+          "available_width_cm": 95,
+          "required_width_cm": 70,
+          "size_share": 0.423913,
+          "site_visits": 92,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "library_lane:angled_rail",
+          "site": "library_lane",
+          "rack_type": "angled_rail",
+          "target_size": "folding",
+          "association_lift": -0.01616176,
+          "available_width_cm": 95,
+          "required_width_cm": 90,
+          "size_share": 0.423913,
+          "site_visits": 92,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "library_lane:standard_loop",
+          "site": "library_lane",
+          "rack_type": "standard_loop",
+          "target_size": "folding",
+          "association_lift": -0.05070466,
+          "available_width_cm": 95,
+          "required_width_cm": 105,
+          "size_share": 0.423913,
+          "site_visits": 92,
+          "fits_clearance": false,
+          "review": true
+        },
+        {
+          "id": "library_lane:cargo_bay",
+          "site": "library_lane",
+          "rack_type": "cargo_bay",
+          "target_size": "folding",
+          "association_lift": -0.69883501,
+          "available_width_cm": 95,
+          "required_width_cm": 165,
+          "size_share": 0.423913,
+          "site_visits": 92,
+          "fits_clearance": false,
+          "review": true
+        },
+        {
+          "id": "market_west:compact_post",
+          "site": "market_west",
+          "rack_type": "compact_post",
+          "target_size": "standard",
+          "association_lift": -0.29804921,
+          "available_width_cm": 230,
+          "required_width_cm": 70,
+          "size_share": 0.428571,
+          "site_visits": 56,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "market_west:angled_rail",
+          "site": "market_west",
+          "rack_type": "angled_rail",
+          "target_size": "standard",
+          "association_lift": 0.11670543,
+          "available_width_cm": 230,
+          "required_width_cm": 90,
+          "size_share": 0.428571,
+          "site_visits": 56,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "market_west:standard_loop",
+          "site": "market_west",
+          "rack_type": "standard_loop",
+          "target_size": "standard",
+          "association_lift": 0.11989365,
+          "available_width_cm": 230,
+          "required_width_cm": 105,
+          "size_share": 0.428571,
+          "site_visits": 56,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "market_west:cargo_bay",
+          "site": "market_west",
+          "rack_type": "cargo_bay",
+          "target_size": "standard",
+          "association_lift": 0.10943636,
+          "available_width_cm": 230,
+          "required_width_cm": 165,
+          "size_share": 0.428571,
+          "site_visits": 56,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "plaza_edge:compact_post",
+          "site": "plaza_edge",
+          "rack_type": "compact_post",
+          "target_size": "longtail",
+          "association_lift": -0.61012955,
+          "available_width_cm": 180,
+          "required_width_cm": 70,
+          "size_share": 0.393162,
+          "site_visits": 117,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "plaza_edge:angled_rail",
+          "site": "plaza_edge",
+          "rack_type": "angled_rail",
+          "target_size": "longtail",
+          "association_lift": -0.28118895,
+          "available_width_cm": 180,
+          "required_width_cm": 90,
+          "size_share": 0.393162,
+          "site_visits": 117,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "plaza_edge:standard_loop",
+          "site": "plaza_edge",
+          "rack_type": "standard_loop",
+          "target_size": "longtail",
+          "association_lift": -0.22950593,
+          "available_width_cm": 180,
+          "required_width_cm": 105,
+          "size_share": 0.393162,
+          "site_visits": 117,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "plaza_edge:cargo_bay",
+          "site": "plaza_edge",
+          "rack_type": "cargo_bay",
+          "target_size": "longtail",
+          "association_lift": 0.9264952,
+          "available_width_cm": 180,
+          "required_width_cm": 165,
+          "size_share": 0.393162,
+          "site_visits": 117,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "studio_row:compact_post",
+          "site": "studio_row",
+          "rack_type": "compact_post",
+          "target_size": "standard",
+          "association_lift": -0.39889682,
+          "available_width_cm": 149,
+          "required_width_cm": 70,
+          "size_share": 0.481481,
+          "site_visits": 81,
+          "fits_clearance": true,
+          "review": true
+        },
+        {
+          "id": "studio_row:angled_rail",
+          "site": "studio_row",
+          "rack_type": "angled_rail",
+          "target_size": "standard",
+          "association_lift": 0.16752303,
+          "available_width_cm": 149,
+          "required_width_cm": 90,
+          "size_share": 0.481481,
+          "site_visits": 81,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "studio_row:standard_loop",
+          "site": "studio_row",
+          "rack_type": "standard_loop",
+          "target_size": "standard",
+          "association_lift": 0.17080636,
+          "available_width_cm": 149,
+          "required_width_cm": 105,
+          "size_share": 0.481481,
+          "site_visits": 81,
+          "fits_clearance": true,
+          "review": false
+        },
+        {
+          "id": "studio_row:cargo_bay",
+          "site": "studio_row",
+          "rack_type": "cargo_bay",
+          "target_size": "standard",
+          "association_lift": 0.13116312,
+          "available_width_cm": 149,
+          "required_width_cm": 165,
+          "size_share": 0.481481,
+          "site_visits": 81,
+          "fits_clearance": false,
+          "review": true
+        }
+      ],
+      "plan_capacity_6": {
+        "items": [
+          {
+            "id": "plaza_edge:cargo_bay",
+            "site": "plaza_edge",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "association_lift": 0.9264952,
+            "side_clearance_margin_cm": 15
+          },
+          {
+            "id": "clinic_back:compact_post",
+            "site": "clinic_back",
+            "rack_type": "compact_post",
+            "target_size": "folding",
+            "association_lift": 0.815055,
+            "side_clearance_margin_cm": 32
+          },
+          {
+            "id": "hall_north:standard_loop",
+            "site": "hall_north",
+            "rack_type": "standard_loop",
+            "target_size": "standard",
+            "association_lift": 0.1997599,
+            "side_clearance_margin_cm": 15
+          },
+          {
+            "id": "library_lane:compact_post",
+            "site": "library_lane",
+            "rack_type": "compact_post",
+            "target_size": "folding",
+            "association_lift": 0.80427117,
+            "side_clearance_margin_cm": 25
+          },
+          {
+            "id": "studio_row:standard_loop",
+            "site": "studio_row",
+            "rack_type": "standard_loop",
+            "target_size": "standard",
+            "association_lift": 0.17080636,
+            "side_clearance_margin_cm": 44
+          },
+          {
+            "id": "market_west:standard_loop",
+            "site": "market_west",
+            "rack_type": "standard_loop",
+            "target_size": "standard",
+            "association_lift": 0.11989365,
+            "side_clearance_margin_cm": 125
+          }
+        ],
+        "capacity_unit": "one_rack_trial_at_one_site",
+        "rack_type_slots": {
+          "cargo_bay": 1,
+          "compact_post": 2,
+          "standard_loop": 3
+        },
+        "unused_slots": 0,
+        "deferred_sites": [],
+        "no_supported_rack_sites": []
+      },
+      "plan_capacity_5": {
+        "items": [
+          {
+            "id": "plaza_edge:cargo_bay",
+            "site": "plaza_edge",
+            "rack_type": "cargo_bay",
+            "target_size": "longtail",
+            "association_lift": 0.9264952,
+            "side_clearance_margin_cm": 15
+          },
+          {
+            "id": "clinic_back:compact_post",
+            "site": "clinic_back",
+            "rack_type": "compact_post",
+            "target_size": "folding",
+            "association_lift": 0.815055,
+            "side_clearance_margin_cm": 32
+          },
+          {
+            "id": "hall_north:standard_loop",
+            "site": "hall_north",
+            "rack_type": "standard_loop",
+            "target_size": "standard",
+            "association_lift": 0.1997599,
+            "side_clearance_margin_cm": 15
+          },
+          {
+            "id": "library_lane:compact_post",
+            "site": "library_lane",
+            "rack_type": "compact_post",
+            "target_size": "folding",
+            "association_lift": 0.80427117,
+            "side_clearance_margin_cm": 25
+          },
+          {
+            "id": "studio_row:standard_loop",
+            "site": "studio_row",
+            "rack_type": "standard_loop",
+            "target_size": "standard",
+            "association_lift": 0.17080636,
+            "side_clearance_margin_cm": 44
+          }
+        ],
+        "capacity_unit": "one_rack_trial_at_one_site",
+        "rack_type_slots": {
+          "cargo_bay": 1,
+          "compact_post": 2,
+          "standard_loop": 2
+        },
+        "unused_slots": 0,
+        "deferred_sites": [
+          "market_west"
+        ],
+        "no_supported_rack_sites": []
+      }
+    }
+  ],
+  "ts": "2026-12-02T20:45:44Z"
+}

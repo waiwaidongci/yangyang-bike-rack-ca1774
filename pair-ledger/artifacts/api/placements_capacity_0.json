@@ -1,0 +1,19 @@
+{
+  "items": [],
+  "capacity_unit": "one_rack_trial_at_one_site",
+  "rack_type_slots": {},
+  "unused_slots": 0,
+  "deferred_sites": [
+    "library_lane",
+    "plaza_edge",
+    "clinic_back",
+    "market_west",
+    "hall_north",
+    "studio_row"
+  ],
+  "no_supported_rack_sites": [],
+  "capacity": 0,
+  "release_id": "5ece0b66-03ad-4d43-bd66-9f5d35ae7601",
+  "dataset_sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+  "action": "release_bike_rack_pilot_cards"
+}

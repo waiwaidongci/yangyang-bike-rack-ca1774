@@ -1,0 +1,143 @@
+{
+  "ts": "2026-12-02T20:46:31.142766+00:00",
+  "total": 27,
+  "passed": 27,
+  "ok": true,
+  "checks": [
+    {
+      "name": "api_workflow_all_assertions",
+      "ok": true,
+      "detail": "34/34"
+    },
+    {
+      "name": "api_release_approved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api_gate_value",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical_rows_equal_fixture",
+      "ok": true,
+      "detail": "180 rows"
+    },
+    {
+      "name": "rows_sha_matches_release",
+      "ok": true,
+      "detail": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7"
+    },
+    {
+      "name": "ledger_clue_hash_reverifies",
+      "ok": true,
+      "detail": "233e8792a7a348c4"
+    },
+    {
+      "name": "ledger_conclusion_signed_and_gate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ledger_pairings_match_api_capacity6",
+      "ok": true,
+      "detail": "{\"clinic_back\": \"compact_post\", \"hall_north\": \"standard_loop\", \"library_lane\": \"compact_post\", \"market_west\": \"cargo_bay\", \"plaza_edge\": \"cargo_bay\", \"studio_row\": \"standard_loop\"}"
+    },
+    {
+      "name": "six_sites_one_to_one",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all_clearance_margins_nonnegative",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "non_uniqueness_recorded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pending_review_count_14",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uncomputable_case_recorded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api_system_of_record_linked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "release_csv_has_header_and_rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sign_audit_exactly_two_unstable_cells",
+      "ok": true,
+      "detail": "[\"angled_rail×folding\", \"angled_rail×compact\"]"
+    },
+    {
+      "name": "sign_audit_18_stable_cells",
+      "ok": true,
+      "detail": "positive=6 negative=12"
+    },
+    {
+      "name": "ledger_unstable_matches_independent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_dispute_resolved_with_both_submissions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_conflict_market_west_preserved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "drill_dispute_open_coverage_5_of_6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "raw_case_never_signed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "drill_case_never_signed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "resume_change_demo_evidence_ok",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical_checkpoint_complete_and_hash_bound",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "crash_and_resume_events_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "api_live_healthz",
+      "ok": true,
+      "detail": "{\"status\":\"healthy\",\"project\":\"yangyang-bike-rack-ca\",\"postgres\":\"ready\",\"redis\":\"ready\"}"
+    }
+  ]
+}

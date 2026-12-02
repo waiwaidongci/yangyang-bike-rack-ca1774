@@ -1,0 +1,13 @@
+{
+  "case_id": "drill-coverage-gap",
+  "clue_set_path": "/workspace/pair-ledger/state/clues/drill-coverage-gap.json",
+  "clue_sha256": "879efdbbd54fb17678c233e272d993550046644e338f09c0f9abdafe904ae2da",
+  "completed": [
+    "ca_analysis",
+    "load_clues",
+    "sign_audit",
+    "sign_conclusion",
+    "team_rules"
+  ],
+  "updated_at": "2026-12-02T20:45:45Z"
+}

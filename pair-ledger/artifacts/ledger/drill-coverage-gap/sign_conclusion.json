@@ -1,0 +1,10 @@
+{
+  "case_id": "drill-coverage-gap",
+  "decision": "suspended_dispute",
+  "signed": false,
+  "dispute_id": "DISP-drill-coverage-gap-02",
+  "opened_at": "2026-12-02T20:45:45Z",
+  "reason": "coverage_gap: union covers 5/6 sites; missing=['studio_row']",
+  "clue_set_sha256": "879efdbbd54fb17678c233e272d993550046644e338f09c0f9abdafe904ae2da",
+  "instruction": "两笔并发确认均留作争议；暂停签发，等两队核清并提交新线索快照后重算。"
+}

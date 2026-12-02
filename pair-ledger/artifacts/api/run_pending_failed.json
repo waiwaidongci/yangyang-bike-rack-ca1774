@@ -1,0 +1,13 @@
+{
+  "id": "ef3319fb-a1f7-4860-b5d0-cfa4056386a0",
+  "dataset_id": "a3d48031-b6ef-49c3-910b-b0d5cc583d47",
+  "state": "failed",
+  "parameters": {
+    "dimensions": 2
+  },
+  "attempts": 1,
+  "created_at": "2026-12-02T20:34:35.727721Z",
+  "finished_at": "2026-12-02T20:34:35.730980Z",
+  "failure": "Rack type or bicycle size is outside the survey catalog.",
+  "report": null
+}

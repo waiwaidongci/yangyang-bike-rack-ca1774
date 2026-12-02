@@ -1,0 +1,71 @@
+{
+  "decision": "dispute_coverage_gap",
+  "field_sites": [
+    "library_lane",
+    "hall_north",
+    "market_west",
+    "plaza_edge",
+    "clinic_back",
+    "studio_row"
+  ],
+  "sites_covered": [
+    "clinic_back",
+    "hall_north",
+    "library_lane",
+    "market_west",
+    "plaza_edge"
+  ],
+  "missing_sites": [
+    "studio_row"
+  ],
+  "coverage_union": 5,
+  "field_size": 6,
+  "conflicts": [],
+  "submissions": [
+    {
+      "team_id": "drill_team_alpha",
+      "label": "演练甲队",
+      "survey": "weekday",
+      "rows_sha256": null,
+      "confirmed_pairs": [
+        {
+          "site": "library_lane",
+          "rack_type": "compact_post"
+        },
+        {
+          "site": "hall_north",
+          "rack_type": "standard_loop"
+        },
+        {
+          "site": "market_west",
+          "rack_type": "cargo_bay"
+        }
+      ],
+      "sites_covered": [
+        "hall_north",
+        "library_lane",
+        "market_west"
+      ]
+    },
+    {
+      "team_id": "drill_team_beta",
+      "label": "演练乙队",
+      "survey": "weekend",
+      "rows_sha256": null,
+      "confirmed_pairs": [
+        {
+          "site": "plaza_edge",
+          "rack_type": "cargo_bay"
+        },
+        {
+          "site": "clinic_back",
+          "rack_type": "compact_post"
+        }
+      ],
+      "sites_covered": [
+        "clinic_back",
+        "plaza_edge"
+      ]
+    }
+  ]
+}

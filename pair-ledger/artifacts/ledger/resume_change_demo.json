@@ -1,0 +1,31 @@
+{
+  "ts": "2026-12-02T20:45:45Z",
+  "case_id": "resume-change-demo",
+  "clue_sha_v1": "bd707333ad0d41acc3fa547efa9ee9b5f7e8a0c2e147d0fc291904502a3bd848",
+  "clue_sha_v2": "ec5886cc898a0b983a148b981c2b2e349d44a03e0d3e30d92fdfbf32151af153",
+  "changed": true,
+  "run1_signed_conclusion": "RESUME-CHANGE-DEMO-SIGN-20261202T204545-bd707333",
+  "run2_signed_conclusion": "RESUME-CHANGE-DEMO-SIGN-20261202T204545-ec5886cc",
+  "checkpoint_clue_sha": "ec5886cc898a0b983a148b981c2b2e349d44a03e0d3e30d92fdfbf32151af153",
+  "checkpoint_completed_stages": [
+    "ca_analysis",
+    "load_clues",
+    "sign_audit",
+    "sign_conclusion",
+    "team_rules"
+  ],
+  "checkpoint_matches_v2": true,
+  "signed_v2_hash_matches": true,
+  "checkpoint_invalidated_events": [
+    {
+      "seq": 38,
+      "ts": "2026-12-02T20:45:45Z",
+      "kind": "checkpoint_invalidated",
+      "case_id": "resume-change-demo",
+      "old_clue_sha256": "bd707333ad0d41acc3fa547efa9ee9b5f7e8a0c2e147d0fc291904502a3bd848",
+      "new_clue_sha256": "ec5886cc898a0b983a148b981c2b2e349d44a03e0d3e30d92fdfbf32151af153"
+    }
+  ],
+  "rule": "same clue hash -> continue from checkpoint; changed hash -> invalidate and recompute",
+  "ok": true
+}

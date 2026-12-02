@@ -1,0 +1,18 @@
+{
+  "case_id": "w39-reconciled-changed",
+  "clue_set_path": "/workspace/pair-ledger/state/clues/w39-reconciled-changed.json",
+  "clue_set_sha256": "5bc4f576ab0881c4411226d8f2dd00d0f6dcc90d275403e8f2e27b5fa7ea099e",
+  "title": "W39 核清线索快照（补充核对说明·哈希变更演练）",
+  "n_clues": 21,
+  "n_team_envelopes": 1,
+  "field_sites": [
+    "library_lane",
+    "hall_north",
+    "market_west",
+    "plaza_edge",
+    "clinic_back",
+    "studio_row"
+  ],
+  "drill": false,
+  "ts": "2026-12-02T20:45:45Z"
+}

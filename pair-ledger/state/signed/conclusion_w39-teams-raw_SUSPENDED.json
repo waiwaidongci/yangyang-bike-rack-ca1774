@@ -1,0 +1,26 @@
+{
+  "case_id": "w39-teams-raw",
+  "decision": "suspended_pending_reconciliation",
+  "signed": false,
+  "dispute_id": "DISP-w39-teams-raw-01",
+  "opened_at": "2026-12-02T20:45:44Z",
+  "conflicts": [
+    {
+      "site": "market_west",
+      "choices": [
+        {
+          "team_id": "team_weekday",
+          "rack_type": "cargo_bay",
+          "basis_association_lift": 0.83477116
+        },
+        {
+          "team_id": "team_weekend",
+          "rack_type": "standard_loop",
+          "basis_association_lift": 0.11989365
+        }
+      ]
+    }
+  ],
+  "clue_set_sha256": "3df186fbf6fae27a4e322ad5d154c00402936ff5398db953047a87e3eed72fbc",
+  "instruction": "同一点位两队确认架型不一致；两笔留争议，暂停签发，核清后以新线索快照重算。"
+}

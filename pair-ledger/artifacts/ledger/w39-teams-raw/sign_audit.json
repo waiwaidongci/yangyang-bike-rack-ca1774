@@ -1,0 +1,653 @@
+{
+  "cells": [
+    {
+      "rack_type": "compact_post",
+      "bike_size": "folding",
+      "association_lift_by_partition": {
+        "full": 1.47169221,
+        "team_weekday": 1.45610446,
+        "team_weekend": 1.43444646
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": 1
+      },
+      "verdict": "stable_positive",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "compact_post",
+      "bike_size": "compact",
+      "association_lift_by_partition": {
+        "full": 1.04688486,
+        "team_weekday": 1.07853365,
+        "team_weekend": 0.98404475
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": 1
+      },
+      "verdict": "stable_positive",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "compact_post",
+      "bike_size": "standard",
+      "association_lift_by_partition": {
+        "full": -0.67087132,
+        "team_weekday": -0.60136749,
+        "team_weekend": -0.79356547
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "compact_post",
+      "bike_size": "longtail",
+      "association_lift_by_partition": {
+        "full": -0.90433387,
+        "team_weekday": -0.86562052,
+        "team_weekend": -0.95868652
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "compact_post",
+      "bike_size": "wide_cargo",
+      "association_lift_by_partition": {
+        "full": -0.82139077,
+        "team_weekday": -0.82090766,
+        "team_weekend": -0.83551934
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "angled_rail",
+      "bike_size": "folding",
+      "association_lift_by_partition": {
+        "full": 0.13344124,
+        "team_weekday": 0.37436712,
+        "team_weekend": -0.30497939
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": -1
+      },
+      "verdict": "mixed_or_zero",
+      "sign_consistent": false
+    },
+    {
+      "rack_type": "angled_rail",
+      "bike_size": "compact",
+      "association_lift_by_partition": {
+        "full": 0.17905047,
+        "team_weekday": 0.32137161,
+        "team_weekend": -0.02259253
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": -1
+      },
+      "verdict": "mixed_or_zero",
+      "sign_consistent": false
+    },
+    {
+      "rack_type": "angled_rail",
+      "bike_size": "standard",
+      "association_lift_by_partition": {
+        "full": 0.25464898,
+        "team_weekday": 0.05100848,
+        "team_weekend": 0.70135855
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": 1
+      },
+      "verdict": "stable_positive",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "angled_rail",
+      "bike_size": "longtail",
+      "association_lift_by_partition": {
+        "full": -0.43433316,
+        "team_weekday": -0.45508833,
+        "team_weekend": -0.37381786
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "angled_rail",
+      "bike_size": "wide_cargo",
+      "association_lift_by_partition": {
+        "full": -0.55837488,
+        "team_weekday": -0.5234344,
+        "team_weekend": -0.64491815
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "standard_loop",
+      "bike_size": "folding",
+      "association_lift_by_partition": {
+        "full": -0.6202811,
+        "team_weekday": -0.70613803,
+        "team_weekend": -0.34261114
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "standard_loop",
+      "bike_size": "compact",
+      "association_lift_by_partition": {
+        "full": -0.27594549,
+        "team_weekday": -0.38088877,
+        "team_weekend": -0.06461189
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "standard_loop",
+      "bike_size": "standard",
+      "association_lift_by_partition": {
+        "full": 0.90259428,
+        "team_weekday": 0.95472722,
+        "team_weekend": 0.67593163
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": 1
+      },
+      "verdict": "stable_positive",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "standard_loop",
+      "bike_size": "longtail",
+      "association_lift_by_partition": {
+        "full": -0.31110063,
+        "team_weekday": -0.33010613,
+        "team_weekend": -0.29851403
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "standard_loop",
+      "bike_size": "wide_cargo",
+      "association_lift_by_partition": {
+        "full": -0.60454747,
+        "team_weekday": -0.60926623,
+        "team_weekend": -0.55158122
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "cargo_bay",
+      "bike_size": "folding",
+      "association_lift_by_partition": {
+        "full": -0.84910076,
+        "team_weekday": -0.83350284,
+        "team_weekend": -0.87340643
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "cargo_bay",
+      "bike_size": "compact",
+      "association_lift_by_partition": {
+        "full": -0.81191957,
+        "team_weekday": -0.79055601,
+        "team_weekend": -0.85123466
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "cargo_bay",
+      "bike_size": "standard",
+      "association_lift_by_partition": {
+        "full": -0.39261519,
+        "team_weekday": -0.46363775,
+        "team_weekend": -0.23622642
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "cargo_bay",
+      "bike_size": "longtail",
+      "association_lift_by_partition": {
+        "full": 1.39252783,
+        "team_weekday": 1.40911607,
+        "team_weekend": 1.36392859
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": 1
+      },
+      "verdict": "stable_positive",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "cargo_bay",
+      "bike_size": "wide_cargo",
+      "association_lift_by_partition": {
+        "full": 1.66981868,
+        "team_weekday": 1.69721496,
+        "team_weekend": 1.61972973
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": 1
+      },
+      "verdict": "stable_positive",
+      "sign_consistent": true
+    }
+  ],
+  "summary": {
+    "stable_positive": 6,
+    "stable_negative": 12,
+    "mixed_or_zero": 2
+  },
+  "stable_cells": [
+    {
+      "rack_type": "compact_post",
+      "bike_size": "folding",
+      "association_lift_by_partition": {
+        "full": 1.47169221,
+        "team_weekday": 1.45610446,
+        "team_weekend": 1.43444646
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": 1
+      },
+      "verdict": "stable_positive",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "compact_post",
+      "bike_size": "compact",
+      "association_lift_by_partition": {
+        "full": 1.04688486,
+        "team_weekday": 1.07853365,
+        "team_weekend": 0.98404475
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": 1
+      },
+      "verdict": "stable_positive",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "compact_post",
+      "bike_size": "standard",
+      "association_lift_by_partition": {
+        "full": -0.67087132,
+        "team_weekday": -0.60136749,
+        "team_weekend": -0.79356547
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "compact_post",
+      "bike_size": "longtail",
+      "association_lift_by_partition": {
+        "full": -0.90433387,
+        "team_weekday": -0.86562052,
+        "team_weekend": -0.95868652
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "compact_post",
+      "bike_size": "wide_cargo",
+      "association_lift_by_partition": {
+        "full": -0.82139077,
+        "team_weekday": -0.82090766,
+        "team_weekend": -0.83551934
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "angled_rail",
+      "bike_size": "standard",
+      "association_lift_by_partition": {
+        "full": 0.25464898,
+        "team_weekday": 0.05100848,
+        "team_weekend": 0.70135855
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": 1
+      },
+      "verdict": "stable_positive",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "angled_rail",
+      "bike_size": "longtail",
+      "association_lift_by_partition": {
+        "full": -0.43433316,
+        "team_weekday": -0.45508833,
+        "team_weekend": -0.37381786
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "angled_rail",
+      "bike_size": "wide_cargo",
+      "association_lift_by_partition": {
+        "full": -0.55837488,
+        "team_weekday": -0.5234344,
+        "team_weekend": -0.64491815
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "standard_loop",
+      "bike_size": "folding",
+      "association_lift_by_partition": {
+        "full": -0.6202811,
+        "team_weekday": -0.70613803,
+        "team_weekend": -0.34261114
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "standard_loop",
+      "bike_size": "compact",
+      "association_lift_by_partition": {
+        "full": -0.27594549,
+        "team_weekday": -0.38088877,
+        "team_weekend": -0.06461189
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "standard_loop",
+      "bike_size": "standard",
+      "association_lift_by_partition": {
+        "full": 0.90259428,
+        "team_weekday": 0.95472722,
+        "team_weekend": 0.67593163
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": 1
+      },
+      "verdict": "stable_positive",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "standard_loop",
+      "bike_size": "longtail",
+      "association_lift_by_partition": {
+        "full": -0.31110063,
+        "team_weekday": -0.33010613,
+        "team_weekend": -0.29851403
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "standard_loop",
+      "bike_size": "wide_cargo",
+      "association_lift_by_partition": {
+        "full": -0.60454747,
+        "team_weekday": -0.60926623,
+        "team_weekend": -0.55158122
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "cargo_bay",
+      "bike_size": "folding",
+      "association_lift_by_partition": {
+        "full": -0.84910076,
+        "team_weekday": -0.83350284,
+        "team_weekend": -0.87340643
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "cargo_bay",
+      "bike_size": "compact",
+      "association_lift_by_partition": {
+        "full": -0.81191957,
+        "team_weekday": -0.79055601,
+        "team_weekend": -0.85123466
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "cargo_bay",
+      "bike_size": "standard",
+      "association_lift_by_partition": {
+        "full": -0.39261519,
+        "team_weekday": -0.46363775,
+        "team_weekend": -0.23622642
+      },
+      "signs": {
+        "full": -1,
+        "team_weekday": -1,
+        "team_weekend": -1
+      },
+      "verdict": "stable_negative",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "cargo_bay",
+      "bike_size": "longtail",
+      "association_lift_by_partition": {
+        "full": 1.39252783,
+        "team_weekday": 1.40911607,
+        "team_weekend": 1.36392859
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": 1
+      },
+      "verdict": "stable_positive",
+      "sign_consistent": true
+    },
+    {
+      "rack_type": "cargo_bay",
+      "bike_size": "wide_cargo",
+      "association_lift_by_partition": {
+        "full": 1.66981868,
+        "team_weekday": 1.69721496,
+        "team_weekend": 1.61972973
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": 1
+      },
+      "verdict": "stable_positive",
+      "sign_consistent": true
+    }
+  ],
+  "unstable_cells": [
+    {
+      "rack_type": "angled_rail",
+      "bike_size": "folding",
+      "association_lift_by_partition": {
+        "full": 0.13344124,
+        "team_weekday": 0.37436712,
+        "team_weekend": -0.30497939
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": -1
+      },
+      "verdict": "mixed_or_zero",
+      "sign_consistent": false
+    },
+    {
+      "rack_type": "angled_rail",
+      "bike_size": "compact",
+      "association_lift_by_partition": {
+        "full": 0.17905047,
+        "team_weekday": 0.32137161,
+        "team_weekend": -0.02259253
+      },
+      "signs": {
+        "full": 1,
+        "team_weekday": 1,
+        "team_weekend": -1
+      },
+      "verdict": "mixed_or_zero",
+      "sign_consistent": false
+    }
+  ]
+}

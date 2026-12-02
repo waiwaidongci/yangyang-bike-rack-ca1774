@@ -1,0 +1,18 @@
+{
+  "case_id": "resume-change-demo",
+  "clue_set_path": "/workspace/pair-ledger/state/clues/resume-change-demo.json",
+  "clue_set_sha256": "ec5886cc898a0b983a148b981c2b2e349d44a03e0d3e30d92fdfbf32151af153",
+  "title": "中断恢复·线索变更演练（第2版）",
+  "n_clues": 21,
+  "n_team_envelopes": 1,
+  "field_sites": [
+    "library_lane",
+    "hall_north",
+    "market_west",
+    "plaza_edge",
+    "clinic_back",
+    "studio_row"
+  ],
+  "drill": true,
+  "ts": "2026-12-02T20:45:45Z"
+}

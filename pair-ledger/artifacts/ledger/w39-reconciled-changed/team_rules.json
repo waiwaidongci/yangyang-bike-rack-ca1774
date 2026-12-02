@@ -1,0 +1,83 @@
+{
+  "decision": "proceed",
+  "field_sites": [
+    "library_lane",
+    "hall_north",
+    "market_west",
+    "plaza_edge",
+    "clinic_back",
+    "studio_row"
+  ],
+  "sites_covered": [
+    "clinic_back",
+    "hall_north",
+    "library_lane",
+    "market_west",
+    "plaza_edge",
+    "studio_row"
+  ],
+  "missing_sites": [],
+  "coverage_union": 6,
+  "field_size": 6,
+  "conflicts": [],
+  "submissions": [
+    {
+      "team_id": "reconciliation_office",
+      "label": "两队核清·值班核对（合并观测重算）",
+      "survey": "all",
+      "rows_sha256": "279b4655981c8d028ae422becc9aa7902d46b100cbad669a3035a608b1d82ed7",
+      "confirmed_pairs": [
+        {
+          "site": "library_lane",
+          "rack_type": "compact_post",
+          "target_size": "compact",
+          "basis_association_lift": 0.7720552,
+          "clearance_margin_cm": 25
+        },
+        {
+          "site": "plaza_edge",
+          "rack_type": "cargo_bay",
+          "target_size": "longtail",
+          "basis_association_lift": 0.71969863,
+          "clearance_margin_cm": 15
+        },
+        {
+          "site": "hall_north",
+          "rack_type": "standard_loop",
+          "target_size": "standard",
+          "basis_association_lift": 0.33765564,
+          "clearance_margin_cm": 15
+        },
+        {
+          "site": "clinic_back",
+          "rack_type": "compact_post",
+          "target_size": "folding",
+          "basis_association_lift": 0.70679235,
+          "clearance_margin_cm": 32
+        },
+        {
+          "site": "market_west",
+          "rack_type": "cargo_bay",
+          "target_size": "longtail",
+          "basis_association_lift": 0.65167797,
+          "clearance_margin_cm": 65
+        },
+        {
+          "site": "studio_row",
+          "rack_type": "standard_loop",
+          "target_size": "standard",
+          "basis_association_lift": 0.31274159,
+          "clearance_margin_cm": 44
+        }
+      ],
+      "sites_covered": [
+        "clinic_back",
+        "hall_north",
+        "library_lane",
+        "market_west",
+        "plaza_edge",
+        "studio_row"
+      ]
+    }
+  ]
+}
